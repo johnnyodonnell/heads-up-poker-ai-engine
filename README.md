@@ -38,14 +38,21 @@ trained for 68 hours) beats all seven scripted test bots by 44 to 300
 bb/100 and is ahead of v1c, the one before it, at every stack depth head
 to head. Against an exploiter that knows its strategy and probes for weak
 spots (local best response), v1d's table loses 146 ± 18 bb/100, against
-208 ± 21 for v1c's; with the turn and river solved live, as served, v1d
-loses 17 ± 37 and v1c 39 ± 36 (on the same deals; the gap is within the
-noise). Against
+208 ± 21 for v1c's; with the turn and river solved live (safe re-solving
+with hedged ranges, as served until 2026-12-01), v1d loses 17 ± 37 and v1c
+39 ± 36 (on the same deals; the gap is within the noise). Against
 [Slumbot](https://slumbot.com), a strong public research bot, v1c was
 about break-even: **+8.6 ± 37.1 bb/100 over 10,000 hands**, played at
 Slumbot's 200bb stacks, deeper than it was trained for.
 Details and every number are in [Results](cfr/README.md#results) and
 [Exploitability](cfr/README.md#exploitability-local-best-response).
+
+We're skeptical of the results against Slumbot: runs of 10,000 hands are
+too noisy to tell the table from live solving. Safe re-solving and the
+range hedges were based on them, so since 2026-12-01 live solving is unsafe,
+with the plain table estimate of your range, as in the 6-max bot, whose
+tests support it. **This change hasn't been tested here** (see
+[Live solving](cfr/README.md#live-solving-v2)).
 
 ## The trained strategy
 

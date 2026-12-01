@@ -30,7 +30,7 @@ hu_cfr/           the engine:
   score.rs          advantage scoring: live solving's edge over the table,
                     scored decision by decision
   live/             live solving: subgame tree, vectorized DCFR, showdowns,
-                    safe re-solving against the table's values, the GPU path
+                    safe re-solving (off by default), the GPU path
   cuda/river.cu     the GPU kernel for turn solves' river subtrees
   pushfold.rs, toy.rs, br.rs   solver validation games and exact best response
 hu/               the `hu` command line (abstraction, train, export, eval, compare,
@@ -198,6 +198,20 @@ decision on the box): it matched live river against our fixed opponents
 (test round 2, below) but is far harder to exploit (local best response
 wins 94 ± 35 bb/100 less against it; "Exploitability", below). It was
 served with live river earlier that day.
+
+**Changed 2026-12-01, untested:** live solving now uses unsafe re-solving
+with the plain table estimate of the opponent's range (the `LiveCfg`
+defaults: `--safe off`, no hedges). Before, it used safe re-solving
+(`--safe best`) with ranges hedged to fit the hands Slumbot held. Both were
+adopted because of our runs against Slumbot, and we're skeptical of those
+results ("Why safe, and the Slumbot runs", below). The new settings follow
+6-max-poker-ai-engine, whose live solving (unsafe, plain estimate) beat its
+table by +9.5 ± 1.6 bb/100 over 400,000 hands. **They haven't been tested in
+this project:** the live-solving results in this README were measured with
+safe re-solving and the hedges, unless they say otherwise. `--safe best
+--opp-floor 0.02 --opp-mix 0.1 --opp-line 0.2 --opp-sizes on --opp-temper
+0.5` brings back the old settings.
+
 `$HU_HOME/live_mode` holds the mode (`serve.sh` reads it), and
 `GET /api/health` shows it:
 
@@ -221,20 +235,20 @@ How a live decision is made (`hu_cfr/src/live/`):
 - **Ranges.** The bot's range is exact (its own strategy). The opponent's is
   estimated from the table: how likely each hand was to play the hand this
   way if the opponent played like our table.
-- **Safe re-solving** (default, `--safe best`). Trusting that estimate
-  failed against Slumbot (below): an opponent that doesn't play like our
-  table often holds hands the estimate rules out, and a re-solve is only an
-  equilibrium of the game it was given, so it can be badly beaten by those
-  hands. Safe solving gives every opponent hand the choice between playing
-  the solve and what it would get against the table from the start of the
-  street (`live/safe.rs`: the table's subtree walked over all hands against
-  the bot's exact range, the opponent best-responding). The solver learns
-  that choice per hand along with its own strategy, so no hand the opponent
-  could hold does better than it would against the table. The opponent's
-  root range is the estimate plus twice the hands that would beat their
-  table value (`--safe-weight 2`): pure Resolve (`--safe-weight resolve`)
-  stops learning when almost no hand wants to enter. `--safe off` is the
-  unsafe solver.
+- **Unsafe re-solving** (the default since 2026-12-01, `--safe off`): the
+  solve trusts that estimate. A re-solve is only an equilibrium of the game
+  it was given, so an opponent who doesn't play like our table, holding
+  hands the estimate rules out, could beat it. **Safe re-solving**
+  (`--safe best`, the default until then, adopted after the Slumbot runs
+  below) guards against that: it gives every opponent hand the choice
+  between playing the solve and what it would get against the table from
+  the start of the street (`live/safe.rs`: the table's subtree walked over
+  all hands against the bot's exact range, the opponent best-responding).
+  The solver learns that choice per hand along with its own strategy, so no
+  hand the opponent could hold does better than it would against the table.
+  The opponent's root range is the estimate plus twice the hands that would
+  beat their table value (`--safe-weight 2`): pure Resolve (`--safe-weight
+  resolve`) stops learning when almost no hand wants to enter.
 
 Checking it:
 
@@ -310,6 +324,13 @@ estimate is still wrong. Slumbot itself is too noisy to measure a few
 bb/100 in a day of play, and its rate limits made long runs unreliable, so
 it is no longer part of testing: the engine is tested only against bots
 built here (the earlier tables and the scripted bots).
+
+**2026-12-01:** we're skeptical of the results against Slumbot, and safe
+re-solving and the hedges shouldn't have been based on them. Each run was
+10,000 hands, ± about 31 bb/100, too few to tell the table, live river and
+live turn apart. Both are now off by default (unsafe re-solving with the
+plain estimate, the first version's settings), following
+6-max-poker-ai-engine's results. The change hasn't been tested here.
 
 ### The test panel (round 1)
 

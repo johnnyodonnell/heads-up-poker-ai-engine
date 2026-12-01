@@ -139,27 +139,27 @@ impl Default for LiveCfg {
             // from equilibrium on real 200bb spots (`hu livebench`).
             turn_iters: 150,
             parallel: true,
-            // The opponent hedges, fit so the ranges predict the hands
-            // Slumbot really held (it shows them after every hand) as well
-            // as possible and are calibrated: `hu slumbot-diag` on one 10k
-            // hand log, checked on another. Trusting the table fully
-            // predicted those hands worse than "any hand" (river start: -2.8
-            // nats/hand vs uniform; these: +0.33, and +0.5 after the
-            // opponent's river actions).
-            opp_floor: 0.02,
-            opp_mix: 0.1,
-            opp_line: 0.2,
-            opp_sizes: true,
-            opp_temper: 0.5,
+            // No opponent hedges (since 2026-12-01; untested here): the
+            // opponent's range is the plain table estimate. The hedges
+            // (opp_floor 0.02, opp_mix 0.1, opp_line 0.2, opp_sizes on,
+            // opp_temper 0.5; still available as flags) were fit to the
+            // hands Slumbot held in our runs against it, results we're
+            // skeptical of (cfr/README.md, "Why safe, and the Slumbot runs").
+            opp_floor: 0.0,
+            opp_mix: 0.0,
+            opp_line: 0.0,
+            opp_sizes: false,
+            opp_temper: 1.0,
             turn_menu: LiveMenu::turn_by_name("medium").unwrap(),
             river_in_turn: LiveMenu::river_in_turn(),
             river_opp_table: false,
-            // Safe re-solving against best responses to the table, with the
-            // likely hands counted too (`hu livebench --check-safe` on real
-            // 200bb spots: hands beat their table value by 9x less than in
-            // unsafe solves on the turn, 5x less on the river, and the
-            // solves do no worse against the estimated range).
-            safe: SafeMode::Best,
+            // Unsafe re-solving (since 2026-12-01; untested here): the solve
+            // trusts the estimated range, as the 6-max bot's live solving
+            // does, which beat its table by +9.5 ± 1.6 bb/100 over 400,000
+            // hands (6-max-poker-ai-engine, cfr/README.md). Safe re-solving
+            // (`--safe best`, with `safe_weight` below) was adopted after
+            // the Slumbot runs.
+            safe: SafeMode::Off,
             safe_weight: Some(2.0),
             gpu: true,
             // Fastest for batch evaluations: 400 live-turn hands on the box
@@ -305,23 +305,26 @@ fn street_start(actions: &[HandAction], street: Street) -> usize {
 }
 
 /// Ranges at the start of `street`, per seat, board hands zeroed, the
-/// opponent's mixed with "any hand" per `opp_mix`.
+/// opponent's mixed with "any hand" per `opp_mix`. If no hand fits the
+/// opponent's line (the estimate is all zeros: with no hedges, a line the
+/// table never plays), the opponent's range is "any hand"; a solve against
+/// an empty range would leave the bot's strategy uniform.
 fn street_ranges(e: &Engine, v: &View, s: &State, mode: LiveMode, key: HandKey, street: Street, st: &mut Stats) -> Result<[Vec<f32>; 2], String> {
     let mut r = estimated_ranges(e, v, s, mode, key, street, st)?;
+    let board = &v.board[..board_len(street)];
+    let mut any = vec![1f32; H];
+    mask(&mut any, board);
+    let opp = &mut r[1 - v.bot];
+    let total: f32 = opp.iter().sum();
+    if total <= 0.0 {
+        *opp = any;
+        return Ok(r);
+    }
     let mix = e.live_cfg.opp_mix;
     if mix > 0.0 {
-        let board = &v.board[..board_len(street)];
-        let mut any = vec![1f32; H];
-        mask(&mut any, board);
-        let opp = &mut r[1 - v.bot];
-        let total: f32 = opp.iter().sum();
         let valid: f32 = any.iter().sum();
-        if total > 0.0 {
-            for (x, u) in opp.iter_mut().zip(&any) {
-                *x = (1.0 - mix) * *x / total * valid + mix * u;
-            }
-        } else {
-            *opp = any;
+        for (x, u) in opp.iter_mut().zip(&any) {
+            *x = (1.0 - mix) * *x / total * valid + mix * u;
         }
     }
     Ok(r)
