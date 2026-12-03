@@ -1,0 +1,7 @@
+[06:48:28] v1c vs run:v1c      -0.0 ±   0.0 bb/100  (100000 hands, Full stacks, 525758 decisions, 0 fallbacks, 0.1s)
+[06:48:28] v1c vs run:v1a      +6.6 ±   5.6 bb/100  (100000 hands, Full stacks, 530168 decisions, 0 fallbacks, 0.1s)
+[07:05:39] v1c (live river) vs run:v1c  scored live - table:   +2.31 ±  1.44 bb/100 (opponent's range),   +1.94 ±  3.10 (its real hand; difference +0.37 ± 2.79); 35353 decisions scored, 0 without a range, 0 range misses
+[07:05:39] v1c (live river) vs run:v1c      +4.7 ±   3.9 bb/100  (100000 hands, Full stacks, 525379 decisions, 3 fallbacks, 1022.3s)
+[07:23:33] v1c (live river) vs run:v1a  scored live - table:   -0.23 ±  1.41 bb/100 (opponent's range),   -0.46 ±  3.05 (its real hand; difference +0.23 ± 2.62); 35975 decisions scored, 0 without a range, 0 range misses
+[07:23:33] v1c (live river) vs run:v1a      +6.9 ±   5.9 bb/100  (100000 hands, Full stacks, 529828 decisions, 1 fallbacks, 1073.5s)
+=== scorevalid done

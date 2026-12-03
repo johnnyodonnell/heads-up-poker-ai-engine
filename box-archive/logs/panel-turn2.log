@@ -1,0 +1,5 @@
+[14:40:50] v1c (live turn) vs run:v1c  scored live - table:   -0.48 ±  4.69 bb/100 (opponent's range),   -5.23 ± 11.08 (its real hand; difference +4.75 ± 9.69); 6924 decisions scored, 0 without a range, 0 range misses
+[14:40:50] v1c (live turn) vs run:v1c      +1.9 ±  15.0 bb/100  (8000 hands, Full stacks, 42980 decisions, 0 fallbacks, 3960 turn solves (2930 on the GPU), 2992.5s)
+[15:30:47] v1c (live turn) vs run:v1a  scored live - table:   +6.20 ±  6.11 bb/100 (opponent's range),   -0.58 ± 11.69 (its real hand; difference +6.78 ± 10.97); 7079 decisions scored, 0 without a range, 0 range misses
+[15:30:47] v1c (live turn) vs run:v1a     +22.5 ±  21.9 bb/100  (8000 hands, Full stacks, 43266 decisions, 0 fallbacks, 4060 turn solves (3037 on the GPU), 2997.2s)
+=== panel done

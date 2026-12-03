@@ -1,0 +1,4 @@
+[22:22:30] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.3s to load)
+[22:27:12] v1c (live turn) vs station    +246.5 ± 317.7 bb/100  (200 hands, Fixed(400) stacks, 758 decisions, 0 fallbacks, 281.6s)
+[22:29:10] v1c (live turn) vs maniac     -542.5 ± 664.7 bb/100  (200 hands, Fixed(400) stacks, 551 decisions, 18 fallbacks, 117.5s)
+[22:33:32] v1c (live turn) vs minbet     +171.4 ± 547.6 bb/100  (200 hands, Fixed(400) stacks, 791 decisions, 17 fallbacks, 262.7s)

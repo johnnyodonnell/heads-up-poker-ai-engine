@@ -1,0 +1,60 @@
+[00:24:13] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (5.6s to load)
+[00:24:13] LBR vs v1c: plays preflop/flop/turn/river; sizes min,0.33,0.5,0.75,1,1.5,2,3,all-in (live streets min,0.5,1,2,all-in); model averages 16 translation draws; 10000 deals from 0, 100bb stacks, seed 6
+  1000/10000 deals, 195s
+  2000/10000 deals, 411s
+  3000/10000 deals, 600s
+  4000/10000 deals, 780s
+  5000/10000 deals, 976s
+  6000/10000 deals, 1170s
+  7000/10000 deals, 1383s
+  8000/10000 deals, 1602s
+  9000/10000 deals, 1799s
+[00:57:44]   LBR preflop (20716 decisions): raise 3 51% (fold: model 72%, real 70%), raise 2 20% (fold: model 65%, real 63%), raise 1.5 13% (fold: model 56%, real 56%), raise min 10% (fold: model 33%, real 32%), call 3%, all-in 3% (fold: model 89%, real 90%), fold 1%, raise 1 0% (fold: model 39%, real 53%)
+[00:57:44]   LBR flop    (6638 decisions): bet min 51% (fold: model 23%, real 24%), raise min 12% (fold: model 52%, real 52%), fold 7%, all-in 6% (fold: model 67%, real 72%), bet 3 5% (fold: model 69%, real 68%), bet 2 4% (fold: model 65%, real 61%), bet 1.5 4% (fold: model 59%, real 54%), bet 0.5 3% (fold: model 32%, real 30%), call 3%, bet 1 2% (fold: model 48%, real 47%), bet 0.33 1% (fold: model 23%, real 21%), bet 0.75 1% (fold: model 41%, real 39%), raise 2 0% (fold: model 69%, real 56%), raise 1.5 0% (fold: model 65%, real 76%), raise 3 0% (fold: model 75%, real 88%), raise 1 0% (fold: model 59%, real 29%)
+[00:57:44]   LBR turn    (3631 decisions): bet min 58% (fold: model 19%, real 19%), fold 12%, all-in 9% (fold: model 46%, real 49%), raise min 6% (fold: model 54%, real 59%), check 3%, call 3%, bet 0.33 2% (fold: model 19%, real 20%), bet 1 2% (fold: model 48%, real 53%), bet 0.5 1% (fold: model 26%, real 31%), bet 3 1% (fold: model 72%, real 78%), bet 2 1% (fold: model 67%, real 72%), bet 1.5 1% (fold: model 57%, real 57%), bet 0.75 1% (fold: model 42%, real 38%), raise 2 0% (fold: model 62%, real 50%), raise 3 0% (fold: model 72%, real 0%), raise 1.5 0% (fold: model 34%, real 100%)
+[00:57:44]   LBR river   (2043 decisions): bet min 51% (fold: model 21%, real 25%), fold 17%, check 9%, all-in 7% (fold: model 46%, real 46%), raise min 3% (fold: model 60%, real 59%), call 2%, bet 1 2% (fold: model 58%, real 60%), bet 0.33 2% (fold: model 25%, real 20%), bet 3 2% (fold: model 81%, real 79%), bet 0.5 1% (fold: model 35%, real 52%), bet 2 1% (fold: model 72%, real 73%), bet 0.75 1% (fold: model 49%, real 48%), bet 1.5 1% (fold: model 60%, real 79%), raise 3 0% (fold: model 89%, real 100%)
+[00:57:44]   saved /home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbequity--lbr1234--100bb-10000-6.lbr
+[00:57:44] LBR vs v1c: LBR wins +202.6 ± 23.5 bb/100 in chips, +207.8 ± 20.6 range-scored  (20000 hands, 2011s; bot 45575 decisions, 1406 fallbacks; 2 model misses, 0 failed deals)
+[00:57:51] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (6.3s to load)
+[00:57:51] LBR vs v1c: plays preflop/flop/turn/river; sizes min,0.33,0.5,0.75,1,1.5,2,3,all-in (live streets min,0.5,1,2,all-in); model averages 16 translation draws; 10000 deals from 0, 100bb stacks, seed 6
+  1000/10000 deals, 374s
+  2000/10000 deals, 750s
+  3000/10000 deals, 1139s
+  4000/10000 deals, 1529s
+  5000/10000 deals, 1894s
+  6000/10000 deals, 2292s
+  7000/10000 deals, 2694s
+  8000/10000 deals, 3073s
+  9000/10000 deals, 3467s
+[02:02:15]   LBR preflop (20793 decisions): raise 3 51% (fold: model 72%, real 70%), raise 2 20% (fold: model 65%, real 63%), raise 1.5 13% (fold: model 57%, real 57%), raise min 11% (fold: model 33%, real 33%), all-in 3% (fold: model 91%, real 91%), call 1%, raise 1 1% (fold: model 52%, real 56%), fold 0%, raise 0.5 0% (fold: model 52%, real 64%), raise 0.33 0% (fold: model 47%, real 53%), raise 0.75 0% (fold: model 59%, real 58%)
+[02:02:15]   LBR flop    (6426 decisions): bet min 46% (fold: model 23%, real 24%), raise min 12% (fold: model 52%, real 52%), fold 8%, all-in 7% (fold: model 64%, real 69%), bet 3 6% (fold: model 71%, real 68%), bet 2 5% (fold: model 66%, real 65%), bet 1.5 4% (fold: model 61%, real 57%), bet 0.5 3% (fold: model 32%, real 28%), call 3%, check 2%, bet 1 2% (fold: model 50%, real 51%), bet 0.33 1% (fold: model 23%, real 19%), bet 0.75 1% (fold: model 41%, real 42%), raise 2 0% (fold: model 69%, real 56%), raise 1.5 0% (fold: model 65%, real 76%), raise 3 0% (fold: model 75%, real 88%), raise 1 0% (fold: model 59%, real 29%), raise 0.5 0% (fold: model 54%, real 67%)
+[02:02:15]   LBR turn    (3278 decisions): bet min 53% (fold: model 19%, real 20%), fold 12%, all-in 9% (fold: model 48%, real 54%), raise min 6% (fold: model 54%, real 58%), check 4%, call 3%, bet 0.33 2% (fold: model 21%, real 24%), bet 1 2% (fold: model 51%, real 56%), bet 0.5 2% (fold: model 29%, real 25%), bet 0.75 1% (fold: model 41%, real 45%), bet 2 1% (fold: model 70%, real 61%), bet 3 1% (fold: model 77%, real 84%), bet 1.5 1% (fold: model 60%, real 59%), raise 2 0% (fold: model 62%, real 50%), raise 3 0% (fold: model 72%, real 0%), raise 1.5 0% (fold: model 34%, real 100%)
+[02:02:15]   LBR river   (1785 decisions): bet min 45% (fold: model 22%, real 25%), fold 17%, check 10%, all-in 7% (fold: model 50%, real 56%), raise min 3% (fold: model 60%, real 58%), call 3%, bet 0.33 3% (fold: model 31%, real 27%), bet 1 3% (fold: model 57%, real 58%), bet 3 2% (fold: model 83%, real 82%), bet 0.5 2% (fold: model 37%, real 45%), bet 2 2% (fold: model 76%, real 69%), bet 1.5 2% (fold: model 70%, real 78%), bet 0.75 1% (fold: model 51%, real 44%), raise 3 0% (fold: model 89%, real 100%)
+[02:02:15]   saved /home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--lbr1234--100bb-10000-6.lbr
+[02:02:15] LBR vs v1c: LBR wins +215.7 ± 24.1 bb/100 in chips, +213.9 ± 21.2 range-scored  (20000 hands, 3864s; bot 45112 decisions, 1992 fallbacks; 2 model misses, 0 failed deals)
+[02:02:24] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (7.0s to load)
+[02:02:30] engine v1a: abstraction a200 [169, 200, 200, 200], stacks [200] (5.5s to load)
+[02:02:30] v1c vs run:v1a      +1.1 ±   8.9 bb/100  (40000 hands, Full stacks, 212881 decisions, 0 fallbacks, 0.1s)
+[02:02:30] v1c vs run:v1c      -0.0 ±   0.0 bb/100  (40000 hands, Full stacks, 212042 decisions, 0 fallbacks, 0.1s)
+[02:02:30] v1c vs maniac     +293.0 ±  29.8 bb/100  (40000 hands, Full stacks, 110351 decisions, 4531 fallbacks, 0.4s)
+[02:02:31] v1c vs station    +208.0 ±  13.9 bb/100  (40000 hands, Full stacks, 153410 decisions, 0 fallbacks, 0.1s)
+[02:02:32] v1c vs minbet     +489.4 ±  26.7 bb/100  (40000 hands, Full stacks, 155299 decisions, 10123 fallbacks, 1.4s)
+[02:02:33] v1c vs overbet     +27.9 ±  22.2 bb/100  (40000 hands, Full stacks, 75865 decisions, 4183 fallbacks, 0.8s)
+[02:02:33] v1c vs shover     +124.7 ±  11.6 bb/100  (40000 hands, Full stacks, 57818 decisions, 0 fallbacks, 0.2s)
+[02:02:40] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (6.3s to load)
+[02:02:45] engine v1a: abstraction a200 [169, 200, 200, 200], stacks [200] (5.1s to load)
+[02:02:45] v1c vs run:v1a      +1.1 ±   8.9 bb/100  (40000 hands, Full stacks, 212881 decisions, 0 fallbacks, 0.1s)
+[02:02:45] v1c vs run:v1c      -0.0 ±   0.0 bb/100  (40000 hands, Full stacks, 212042 decisions, 0 fallbacks, 0.1s)
+[02:03:07] v1c vs maniac     +194.2 ±  28.6 bb/100  (40000 hands, Full stacks, 108882 decisions, 3062 fallbacks, 21.7s)
+[02:03:07] v1c vs station    +208.0 ±  13.9 bb/100  (40000 hands, Full stacks, 153410 decisions, 0 fallbacks, 0.0s)
+[02:03:47] v1c vs minbet     +472.8 ±  26.4 bb/100  (40000 hands, Full stacks, 155191 decisions, 10015 fallbacks, 39.5s)
+[02:04:12] v1c vs overbet     +11.4 ±  22.0 bb/100  (40000 hands, Full stacks, 75361 decisions, 3679 fallbacks, 25.3s)
+[02:04:12] v1c vs shover     +124.7 ±  11.6 bb/100  (40000 hands, Full stacks, 57818 decisions, 0 fallbacks, 0.2s)
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-run_v1a--100bb-20000-6.txt     +1.1 ±   8.9 bb/100   minus base:   +0.00 ±  0.00
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-run_v1c--100bb-20000-6.txt     -0.0 ±   0.0 bb/100   minus base:   +0.00 ±  0.00
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-maniac--100bb-20000-6.txt   +194.2 ±  28.6 bb/100   minus base:  -98.78 ± 11.96
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-station--100bb-20000-6.txt   +208.0 ±  13.9 bb/100   minus base:   +0.00 ±  0.00
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-minbet--100bb-20000-6.txt   +472.8 ±  26.4 bb/100   minus base:  -16.60 ±  6.76
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-overbet--100bb-20000-6.txt    +11.4 ±  22.0 bb/100   minus base:  -16.53 ±  5.03
+/home/johnny/Workspace/heads-up-poker-ai-engine/evals/fallback/fbrange--vs-shover--100bb-20000-6.txt   +124.7 ±  11.6 bb/100   minus base:   +0.00 ±  0.00
+batch done

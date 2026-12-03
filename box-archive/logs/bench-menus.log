@@ -1,0 +1,103 @@
+=== menu lean
+[03:01:53] run bench-lean stack 200 (100bb), abstraction a10k [169, 10000, 5000, 2000], menu lean: [68, 1038, 7750, 40622] decision nodes, 351687969 entries (5.24 GiB), 20 threads, target 1000000000 iterations
+[03:02:01]   0.5%  5000000 iterations  645013/s  elapsed 0.1 min  eta 25.7 min  discounts 1
+[03:02:09]   1.0%  10000000 iterations  634223/s  elapsed 0.3 min  eta 26.0 min  discounts 2
+[03:02:18]   1.5%  15000000 iterations  607581/s  elapsed 0.4 min  eta 27.0 min  discounts 3
+[03:02:28]   2.0%  20000000 iterations  575941/s  elapsed 0.6 min  eta 28.4 min  discounts 4
+[03:02:39]   2.5%  25000000 iterations  541622/s  elapsed 0.8 min  eta 30.0 min  discounts 5
+[03:02:51]   3.0%  30000000 iterations  519137/s  elapsed 1.0 min  eta 31.1 min  discounts 6
+[03:03:02]   3.5%  35000000 iterations  505820/s  elapsed 1.2 min  eta 31.8 min  discounts 7
+[03:03:14]   4.0%  40000000 iterations  491151/s  elapsed 1.4 min  eta 32.6 min  discounts 8
+[03:03:27]   4.5%  45000000 iterations  478259/s  elapsed 1.6 min  eta 33.3 min  discounts 9
+[03:03:40]   5.0%  50000000 iterations  466640/s  elapsed 1.8 min  eta 33.9 min  discounts 10
+[03:03:53]   5.5%  55000000 iterations  457546/s  elapsed 2.0 min  eta 34.4 min  discounts 11
+[03:04:06]   6.0%  60000000 iterations  449479/s  elapsed 2.2 min  eta 34.9 min  discounts 12
+[03:04:20]   6.5%  65000000 iterations  441985/s  elapsed 2.5 min  eta 35.3 min  discounts 13
+[03:04:34]   7.0%  70000000 iterations  435387/s  elapsed 2.7 min  eta 35.6 min  discounts 14
+[03:04:48]   7.5%  75000000 iterations  429142/s  elapsed 2.9 min  eta 35.9 min  discounts 15
+[03:05:02]   8.0%  80000000 iterations  422941/s  elapsed 3.2 min  eta 36.3 min  discounts 16
+[03:05:16]   8.5%  85000000 iterations  417755/s  elapsed 3.4 min  eta 36.5 min  discounts 17
+[03:05:31]   9.0%  90000000 iterations  412946/s  elapsed 3.6 min  eta 36.7 min  discounts 18
+[03:05:45]   9.5%  95000000 iterations  408588/s  elapsed 3.9 min  eta 36.9 min  discounts 19
+[03:06:00]  10.0%  100000000 iterations  404349/s  elapsed 4.1 min  eta 37.1 min  discounts 20
+[03:06:15]  10.5%  105000000 iterations  400009/s  elapsed 4.4 min  eta 37.3 min  discounts 21
+[03:06:31]  11.0%  110000000 iterations  396068/s  elapsed 4.6 min  eta 37.5 min  discounts 22
+[03:06:46]  11.5%  115000000 iterations  392384/s  elapsed 4.9 min  eta 37.6 min  discounts 23
+[03:07:02]  12.0%  120000000 iterations  388631/s  elapsed 5.1 min  eta 37.7 min  discounts 24
+[03:07:17]  12.5%  125000000 iterations  385154/s  elapsed 5.4 min  eta 37.9 min  discounts 25
+[03:07:33]  13.0%  130000000 iterations  382307/s  elapsed 5.7 min  eta 37.9 min  discounts 26
+[03:07:49]  13.5%  135000000 iterations  379487/s  elapsed 5.9 min  eta 38.0 min  discounts 27
+[03:08:04]  14.0%  140000000 iterations  376833/s  elapsed 6.2 min  eta 38.0 min  discounts 28
+[03:08:20]  14.5%  145000000 iterations  374312/s  elapsed 6.5 min  eta 38.1 min  discounts 29
+[03:08:36]  15.0%  150000000 iterations  371836/s  elapsed 6.7 min  eta 38.1 min  discounts 30
+=== menu cap
+[03:08:55] run bench-cap stack 200 (100bb), abstraction a10k [169, 10000, 5000, 2000], menu cap: [84, 1096, 7936, 41048] decision nodes, 358782081 entries (5.35 GiB), 20 threads, target 1000000000 iterations
+[03:09:02]   0.5%  5000000 iterations  661949/s  elapsed 0.1 min  eta 25.1 min  discounts 1
+[03:09:10]   1.0%  10000000 iterations  663725/s  elapsed 0.3 min  eta 24.9 min  discounts 2
+[03:09:18]   1.5%  15000000 iterations  630998/s  elapsed 0.4 min  eta 26.0 min  discounts 3
+[03:09:28]   2.0%  20000000 iterations  595599/s  elapsed 0.6 min  eta 27.4 min  discounts 4
+[03:09:39]   2.5%  25000000 iterations  569230/s  elapsed 0.7 min  eta 28.5 min  discounts 5
+[03:09:49]   3.0%  30000000 iterations  548765/s  elapsed 0.9 min  eta 29.5 min  discounts 6
+[03:10:01]   3.5%  35000000 iterations  530805/s  elapsed 1.1 min  eta 30.3 min  discounts 7
+[03:10:12]   4.0%  40000000 iterations  514576/s  elapsed 1.3 min  eta 31.1 min  discounts 8
+[03:10:25]   4.5%  45000000 iterations  498696/s  elapsed 1.5 min  eta 31.9 min  discounts 9
+[03:10:38]   5.0%  50000000 iterations  484395/s  elapsed 1.7 min  eta 32.7 min  discounts 10
+[03:10:51]   5.5%  55000000 iterations  472558/s  elapsed 1.9 min  eta 33.3 min  discounts 11
+[03:11:05]   6.0%  60000000 iterations  461731/s  elapsed 2.2 min  eta 33.9 min  discounts 12
+[03:11:18]   6.5%  65000000 iterations  452823/s  elapsed 2.4 min  eta 34.4 min  discounts 13
+[03:11:32]   7.0%  70000000 iterations  444869/s  elapsed 2.6 min  eta 34.8 min  discounts 14
+[03:11:46]   7.5%  75000000 iterations  437358/s  elapsed 2.9 min  eta 35.2 min  discounts 15
+[03:12:01]   8.0%  80000000 iterations  430399/s  elapsed 3.1 min  eta 35.6 min  discounts 16
+[03:12:15]   8.5%  85000000 iterations  424180/s  elapsed 3.3 min  eta 36.0 min  discounts 17
+[03:12:30]   9.0%  90000000 iterations  418233/s  elapsed 3.6 min  eta 36.3 min  discounts 18
+[03:12:45]   9.5%  95000000 iterations  412502/s  elapsed 3.8 min  eta 36.6 min  discounts 19
+[03:13:00]  10.0%  100000000 iterations  407300/s  elapsed 4.1 min  eta 36.8 min  discounts 20
+[03:13:16]  10.5%  105000000 iterations  402464/s  elapsed 4.3 min  eta 37.1 min  discounts 21
+[03:13:31]  11.0%  110000000 iterations  398067/s  elapsed 4.6 min  eta 37.3 min  discounts 22
+[03:13:47]  11.5%  115000000 iterations  393967/s  elapsed 4.9 min  eta 37.4 min  discounts 23
+[03:14:02]  12.0%  120000000 iterations  390174/s  elapsed 5.1 min  eta 37.6 min  discounts 24
+[03:14:18]  12.5%  125000000 iterations  386317/s  elapsed 5.4 min  eta 37.7 min  discounts 25
+[03:14:34]  13.0%  130000000 iterations  382732/s  elapsed 5.7 min  eta 37.9 min  discounts 26
+[03:14:50]  13.5%  135000000 iterations  379581/s  elapsed 5.9 min  eta 38.0 min  discounts 27
+[03:15:07]  14.0%  140000000 iterations  376238/s  elapsed 6.2 min  eta 38.1 min  discounts 28
+[03:15:23]  14.5%  145000000 iterations  373356/s  elapsed 6.5 min  eta 38.2 min  discounts 29
+[03:15:40]  15.0%  150000000 iterations  370537/s  elapsed 6.7 min  eta 38.2 min  discounts 30
+=== menu wide
+[03:15:57] run bench-wide stack 200 (100bb), abstraction a10k [169, 10000, 5000, 2000], menu wide: [144, 3784, 35048, 141200] decision nodes, 1321628501 entries (19.69 GiB), 20 threads, target 1000000000 iterations
+[03:16:15]   0.5%  5000000 iterations  271810/s  elapsed 0.3 min  eta 61.0 min  discounts 1
+[03:16:31]   1.0%  10000000 iterations  294941/s  elapsed 0.6 min  eta 55.9 min  discounts 2
+[03:16:47]   1.5%  15000000 iterations  299374/s  elapsed 0.8 min  eta 54.8 min  discounts 3
+[03:17:04]   2.0%  20000000 iterations  297433/s  elapsed 1.1 min  eta 54.9 min  discounts 4
+[03:17:23]   2.5%  25000000 iterations  288832/s  elapsed 1.4 min  eta 56.3 min  discounts 5
+[03:17:43]   3.0%  30000000 iterations  281753/s  elapsed 1.8 min  eta 57.4 min  discounts 6
+[03:18:04]   3.5%  35000000 iterations  275028/s  elapsed 2.1 min  eta 58.5 min  discounts 7
+[03:18:25]   4.0%  40000000 iterations  269303/s  elapsed 2.5 min  eta 59.4 min  discounts 8
+[03:18:47]   4.5%  45000000 iterations  264214/s  elapsed 2.8 min  eta 60.2 min  discounts 9
+[03:19:11]   5.0%  50000000 iterations  257655/s  elapsed 3.2 min  eta 61.5 min  discounts 10
+[03:19:34]   5.5%  55000000 iterations  252801/s  elapsed 3.6 min  eta 62.3 min  discounts 11
+[03:19:58]   6.0%  60000000 iterations  248351/s  elapsed 4.0 min  eta 63.1 min  discounts 12
+[03:20:23]   6.5%  65000000 iterations  243802/s  elapsed 4.4 min  eta 63.9 min  discounts 13
+[03:20:49]   7.0%  70000000 iterations  239164/s  elapsed 4.9 min  eta 64.8 min  discounts 14
+[03:21:15]   7.5%  75000000 iterations  235238/s  elapsed 5.3 min  eta 65.5 min  discounts 15
+[03:21:42]   8.0%  80000000 iterations  231653/s  elapsed 5.8 min  eta 66.2 min  discounts 16
+[03:22:08]   8.5%  85000000 iterations  228672/s  elapsed 6.2 min  eta 66.7 min  discounts 17
+[03:22:35]   9.0%  90000000 iterations  226053/s  elapsed 6.6 min  eta 67.1 min  discounts 18
+=== menu wide-river
+[03:23:01] run bench-wide-river stack 200 (100bb), abstraction a10k [169, 10000, 5000, 2000], menu wide-river: [144, 3784, 35048, 191592] decision nodes, 1623980501 entries (24.20 GiB), 20 threads, target 1000000000 iterations
+[03:23:22]   0.5%  5000000 iterations  239992/s  elapsed 0.3 min  eta 69.1 min  discounts 1
+[03:23:40]   1.0%  10000000 iterations  257115/s  elapsed 0.6 min  eta 64.2 min  discounts 2
+[03:23:59]   1.5%  15000000 iterations  259334/s  elapsed 1.0 min  eta 63.3 min  discounts 3
+[03:24:19]   2.0%  20000000 iterations  257246/s  elapsed 1.3 min  eta 63.5 min  discounts 4
+[03:24:41]   2.5%  25000000 iterations  248885/s  elapsed 1.7 min  eta 65.3 min  discounts 5
+[03:25:05]   3.0%  30000000 iterations  242525/s  elapsed 2.1 min  eta 66.7 min  discounts 6
+[03:25:29]   3.5%  35000000 iterations  236566/s  elapsed 2.5 min  eta 68.0 min  discounts 7
+[03:25:54]   4.0%  40000000 iterations  231579/s  elapsed 2.9 min  eta 69.1 min  discounts 8
+[03:26:19]   4.5%  45000000 iterations  226799/s  elapsed 3.3 min  eta 70.2 min  discounts 9
+[03:26:46]   5.0%  50000000 iterations  222458/s  elapsed 3.7 min  eta 71.2 min  discounts 10
+[03:27:13]   5.5%  55000000 iterations  218370/s  elapsed 4.2 min  eta 72.1 min  discounts 11
+[03:27:41]   6.0%  60000000 iterations  214453/s  elapsed 4.7 min  eta 73.1 min  discounts 12
+[03:28:09]   6.5%  65000000 iterations  211033/s  elapsed 5.1 min  eta 73.8 min  discounts 13
+[03:28:38]   7.0%  70000000 iterations  207909/s  elapsed 5.6 min  eta 74.6 min  discounts 14
+[03:29:07]   7.5%  75000000 iterations  205016/s  elapsed 6.1 min  eta 75.2 min  discounts 15
+[03:29:37]   8.0%  80000000 iterations  201977/s  elapsed 6.6 min  eta 75.9 min  discounts 16
+bench done

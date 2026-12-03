@@ -1,0 +1,18 @@
+[07:56:32] v1c (live river) vs run:v1c  scored live - table:   -8.20 ±  0.50 bb/100 (opponent's range),   -8.52 ±  1.01 (its real hand; difference +0.32 ± 0.91); 269202 decisions scored, 0 without a range, 0 range misses
+[07:56:32] v1c (live river) vs run:v1c     -10.2 ±   1.4 bb/100  (800000 hands, Full stacks, 4201270 decisions, 23 fallbacks, 294.0s)
+seed 7 rerun: raw per deal identical
+seed 7 rerun: scored per deal identical
+[07:56:38] v1c vs run:v1c      +0.0 ±   0.0 bb/100  (800000 hands, Full stacks, 4218668 decisions, 0 fallbacks, 0.5s)
+[08:01:25] v1c (live river) vs run:v1c  scored live - table:   -8.82 ±  0.49 bb/100 (opponent's range),   -9.24 ±  1.01 (its real hand; difference +0.43 ± 0.92); 270253 decisions scored, 0 without a range, 0 range misses
+[08:01:25] v1c (live river) vs run:v1c     -10.0 ±   1.4 bb/100  (800000 hands, Full stacks, 4198009 decisions, 32 fallbacks, 282.3s)
+big-it10 run_v1c: 400000 deals (bb/100 ± 95%; per-deal SD in bb)
+  raw paired live - table                    -9.98 ±  1.41   SD   4.55
+  scored, opponent's range                   -8.82 ±  0.49   SD   1.59
+  scored, its real hand                      -9.24 ±  1.01   SD   3.26
+  raw - scored(range)  [bias check, ~0]      -1.16 ±  1.39   SD   4.48
+  raw - scored(real)   [bias check, ~0]      -0.74 ±  1.21   SD   3.91
+  scored real - range  [bias check, ~0]      -0.43 ±  0.92   SD   2.95
+  deals where raw differs: 18.6%; deals with nonzero score: 30.0%
+  error bar ratio raw/scored: 2.86x  -> 8.2x fewer deals
+Traceback (most recent call last):
+=== scorerep done

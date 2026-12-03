@@ -1,0 +1,12 @@
+[07:41:54] v1c (live turn) vs run:v1c     -36.6 ±  51.2 bb/100  (400 hands, Full stacks, 2084 decisions, 0 fallbacks, 197 turn solves (0 on the GPU), 293.3s)
+cpu: 298.503498551 s
+[07:44:40] v1c (live turn) vs run:v1c     -36.6 ±  51.2 bb/100  (400 hands, Full stacks, 2084 decisions, 0 fallbacks, 197 turn solves (111 on the GPU), 161.0s)
+gpu2: 166.503196716 s
+[07:46:49] v1c (live turn) vs run:v1c     -36.6 ±  51.2 bb/100  (400 hands, Full stacks, 2084 decisions, 0 fallbacks, 197 turn solves (132 on the GPU), 124.0s)
+gpu4: 128.962184382 s
+[07:49:25] v1c (live turn) vs run:v1c     -36.6 ±  51.2 bb/100  (400 hands, Full stacks, 2084 decisions, 0 fallbacks, 197 turn solves (197 on the GPU), 150.6s)
+gpu20: 156.256799374 s
+gpu2: per-deal results identical to cpu
+gpu4: per-deal results identical to cpu
+gpu20: per-deal results identical to cpu
+=== gputhru done

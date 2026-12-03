@@ -1,0 +1,11 @@
+[10:53:45] waiting for v1d's training to finish
+[16:04:49] training done; table matches v1d vs v1c at the shorter depths
+[00:04:57] v1d vs run:v1c      +9.8 ±   7.1 bb/100  (40000 hands, Fixed(140) stacks, 213451 decisions, 246 fallbacks, 0.0s)
+[00:05:07] v1d vs run:v1c      +5.5 ±   6.1 bb/100  (40000 hands, Fixed(100) stacks, 209814 decisions, 371 fallbacks, 0.1s)
+[00:05:19] v1d vs run:v1c      +2.8 ±   4.5 bb/100  (40000 hands, Fixed(70) stacks, 211340 decisions, 284 fallbacks, 0.1s)
+[00:05:30] v1d vs run:v1c      +1.7 ±   3.4 bb/100  (40000 hands, Fixed(50) stacks, 213205 decisions, 335 fallbacks, 0.1s)
+[00:05:41] v1d vs run:v1c      +0.7 ±   1.9 bb/100  (40000 hands, Fixed(24) stacks, 190304 decisions, 593 fallbacks, 0.1s)
+[00:05:51] v1d vs run:v1c      +0.2 ±   0.5 bb/100  (40000 hands, Fixed(12) stacks, 90688 decisions, 64 fallbacks, 0.3s)
+[16:05:53] waiting for 10 quiet minutes
+{"abstraction":"a10k","buckets":[169,10000,5000,2000],"fallback":"equity","live":"turn","riverIters":400,"safe":"best","strategies":[{"iterations":871288897,"menu":"wide-river","stackBb":6},{"iterations":1094124959,"menu":"wide-river","stackBb":12},{"iterations":2859886715,"menu":"wide-river","stackBb":25},{"iterations":4476554509,"menu":"wide-river","stackBb":35},{"iterations":7892590408,"menu":"wide-river","stackBb":50},{"iterations":13016815903,"menu":"wide-river","stackBb":70},{"iterations":23088371570,"menu":"wide-river","stackBb":100}],"turnIters":150}
+[16:06:00] === now serving v1d

@@ -1,0 +1,125 @@
+=== v1a: stack 200, 300000000 iterations
+[20:13:28] run v1a stack 200 (100bb), abstraction a200 [169, 200, 200, 200], menu lean: [68, 1038, 7750, 40622] decision nodes, 26472769 entries (0.39 GiB), 20 threads, target 300000000 iterations
+[20:13:30]   0.5%  1500000 iterations  682998/s  elapsed 0.0 min  eta 7.3 min  discounts 1
+[20:13:33]   1.0%  3000000 iterations  577461/s  elapsed 0.1 min  eta 8.6 min  discounts 2
+[20:13:36]   1.5%  4500000 iterations  521749/s  elapsed 0.1 min  eta 9.4 min  discounts 3
+[20:13:40]   2.0%  6000000 iterations  489461/s  elapsed 0.2 min  eta 10.0 min  discounts 4
+[20:13:44]   2.5%  7500000 iterations  464221/s  elapsed 0.3 min  eta 10.5 min  discounts 5
+[20:13:48]   3.0%  9000000 iterations  445906/s  elapsed 0.3 min  eta 10.9 min  discounts 6
+[20:13:52]   3.5%  10500000 iterations  429705/s  elapsed 0.4 min  eta 11.2 min  discounts 7
+[20:13:56]   4.0%  12000000 iterations  419121/s  elapsed 0.5 min  eta 11.5 min  discounts 8
+[20:14:01]   4.5%  13500000 iterations  410901/s  elapsed 0.5 min  eta 11.6 min  discounts 9
+[20:14:05]   5.0%  15000000 iterations  404023/s  elapsed 0.6 min  eta 11.8 min  discounts 10
+[20:14:09]   5.5%  16500000 iterations  398192/s  elapsed 0.7 min  eta 11.9 min  discounts 11
+[20:14:14]   6.0%  18000000 iterations  392858/s  elapsed 0.8 min  eta 12.0 min  discounts 12
+[20:14:18]   6.5%  19500000 iterations  388409/s  elapsed 0.8 min  eta 12.0 min  discounts 13
+[20:14:22]   7.0%  21000000 iterations  384515/s  elapsed 0.9 min  eta 12.1 min  discounts 14
+[20:14:27]   7.5%  22500000 iterations  380925/s  elapsed 1.0 min  eta 12.1 min  discounts 15
+[20:14:31]   8.0%  24000000 iterations  378027/s  elapsed 1.1 min  eta 12.2 min  discounts 16
+[20:14:36]   8.5%  25500000 iterations  375406/s  elapsed 1.1 min  eta 12.2 min  discounts 17
+[20:14:40]   9.0%  27000000 iterations  373086/s  elapsed 1.2 min  eta 12.2 min  discounts 18
+[20:14:45]   9.5%  28500000 iterations  370893/s  elapsed 1.3 min  eta 12.2 min  discounts 19
+[20:14:49]  10.0%  30000000 iterations  368966/s  elapsed 1.4 min  eta 12.2 min  discounts 20
+[20:14:54]  10.5%  31500000 iterations  366766/s  elapsed 1.4 min  eta 12.2 min  discounts 21
+[20:14:58]  11.0%  33000000 iterations  364817/s  elapsed 1.5 min  eta 12.2 min  discounts 22
+[20:15:03]  11.5%  34500000 iterations  363054/s  elapsed 1.6 min  eta 12.2 min  discounts 23
+[20:15:07]  12.0%  36000000 iterations  361405/s  elapsed 1.7 min  eta 12.2 min  discounts 24
+[20:15:12]  12.5%  37500000 iterations  359738/s  elapsed 1.7 min  eta 12.2 min  discounts 25
+[20:15:17]  13.0%  39000000 iterations  358161/s  elapsed 1.8 min  eta 12.1 min  discounts 26
+[20:15:21]  13.5%  40500000 iterations  356767/s  elapsed 1.9 min  eta 12.1 min  discounts 27
+[20:15:26]  14.0%  42000000 iterations  355333/s  elapsed 2.0 min  eta 12.1 min  discounts 28
+[20:15:31]  14.5%  43500000 iterations  354147/s  elapsed 2.0 min  eta 12.1 min  discounts 29
+[20:15:35]  15.0%  45000000 iterations  353075/s  elapsed 2.1 min  eta 12.0 min  discounts 30
+[20:15:40]  15.5%  46500000 iterations  352019/s  elapsed 2.2 min  eta 12.0 min  discounts 31
+[20:15:45]  16.0%  48000000 iterations  351018/s  elapsed 2.3 min  eta 12.0 min  discounts 32
+[20:15:49]  16.5%  49500000 iterations  350106/s  elapsed 2.4 min  eta 11.9 min  discounts 33
+[20:15:54]  17.0%  51000000 iterations  349190/s  elapsed 2.4 min  eta 11.9 min  discounts 34
+[20:15:59]  17.5%  52500000 iterations  348312/s  elapsed 2.5 min  eta 11.8 min  discounts 35
+[20:16:03]  18.0%  54000000 iterations  347609/s  elapsed 2.6 min  eta 11.8 min  discounts 36
+[20:16:08]  18.5%  55500000 iterations  346975/s  elapsed 2.7 min  eta 11.7 min  discounts 37
+[20:16:12]  19.0%  57000000 iterations  346435/s  elapsed 2.7 min  eta 11.7 min  discounts 38
+[20:16:17]  19.5%  58500000 iterations  345420/s  elapsed 2.8 min  eta 11.7 min  discounts 39
+[20:16:22]  20.0%  60000000 iterations  344800/s  elapsed 2.9 min  eta 11.6 min  discounts 40  pruning
+[20:16:31]  21.0%  63000000 iterations  344600/s  elapsed 3.0 min  eta 11.5 min  discounts 40  pruning
+[20:16:39]  22.0%  66000000 iterations  344489/s  elapsed 3.2 min  eta 11.3 min  discounts 40  pruning
+[20:16:48]  23.0%  69000000 iterations  344628/s  elapsed 3.3 min  eta 11.2 min  discounts 40  pruning
+[20:16:57]  24.0%  72000000 iterations  344617/s  elapsed 3.5 min  eta 11.0 min  discounts 40  pruning
+[20:17:05]  25.0%  75000000 iterations  344640/s  elapsed 3.6 min  eta 10.9 min  discounts 40  pruning
+[20:17:14]  26.0%  78000000 iterations  344965/s  elapsed 3.8 min  eta 10.7 min  discounts 40  pruning
+[20:17:23]  27.0%  81000000 iterations  345014/s  elapsed 3.9 min  eta 10.6 min  discounts 40  pruning
+[20:17:31]  28.0%  84000000 iterations  345308/s  elapsed 4.1 min  eta 10.4 min  discounts 40  pruning
+[20:17:39]  29.0%  87000000 iterations  345738/s  elapsed 4.2 min  eta 10.3 min  discounts 40  pruning
+[20:17:48]  30.0%  90000000 iterations  346233/s  elapsed 4.3 min  eta 10.1 min  discounts 40  pruning
+[20:17:56]  31.0%  93000000 iterations  346819/s  elapsed 4.5 min  eta 9.9 min  discounts 40  pruning
+[20:18:04]  32.0%  96000000 iterations  347247/s  elapsed 4.6 min  eta 9.8 min  discounts 40  pruning
+[20:18:13]  33.0%  99000000 iterations  347779/s  elapsed 4.7 min  eta 9.6 min  discounts 40  pruning
+[20:18:21]  34.0%  102000000 iterations  348357/s  elapsed 4.9 min  eta 9.5 min  discounts 40  pruning
+[20:18:29]  35.0%  105000000 iterations  349105/s  elapsed 5.0 min  eta 9.3 min  discounts 40  pruning
+[20:18:37]  36.0%  108000000 iterations  349774/s  elapsed 5.1 min  eta 9.1 min  discounts 40  pruning
+[20:18:45]  37.0%  111000000 iterations  350438/s  elapsed 5.3 min  eta 9.0 min  discounts 40  pruning
+[20:18:52]  38.0%  114000000 iterations  351291/s  elapsed 5.4 min  eta 8.8 min  discounts 40  pruning
+[20:19:00]  39.0%  117000000 iterations  351982/s  elapsed 5.5 min  eta 8.7 min  discounts 40  pruning
+[20:19:08]  40.0%  120000000 iterations  352829/s  elapsed 5.7 min  eta 8.5 min  discounts 40  pruning
+[20:19:16]  41.0%  123000000 iterations  353628/s  elapsed 5.8 min  eta 8.3 min  discounts 40  pruning
+[20:19:23]  42.0%  126000000 iterations  354305/s  elapsed 5.9 min  eta 8.2 min  discounts 40  pruning
+[20:19:31]  43.0%  129000000 iterations  355160/s  elapsed 6.1 min  eta 8.0 min  discounts 40  pruning
+[20:19:39]  44.0%  132000000 iterations  356024/s  elapsed 6.2 min  eta 7.9 min  discounts 40  pruning
+[20:19:46]  45.0%  135000000 iterations  356977/s  elapsed 6.3 min  eta 7.7 min  discounts 40  pruning
+[20:19:54]  46.0%  138000000 iterations  357801/s  elapsed 6.4 min  eta 7.5 min  discounts 40  pruning
+[20:20:01]  47.0%  141000000 iterations  358577/s  elapsed 6.6 min  eta 7.4 min  discounts 40  pruning
+[20:20:09]  48.0%  144000000 iterations  359402/s  elapsed 6.7 min  eta 7.2 min  discounts 40  pruning
+[20:20:16]  49.0%  147000000 iterations  360330/s  elapsed 6.8 min  eta 7.1 min  discounts 40  pruning
+[20:20:23]  50.0%  150000000 iterations  361186/s  elapsed 6.9 min  eta 6.9 min  discounts 40  pruning
+[20:20:30]  51.0%  153000000 iterations  362145/s  elapsed 7.0 min  eta 6.8 min  discounts 40  pruning
+[20:20:37]  52.0%  156000000 iterations  363091/s  elapsed 7.2 min  eta 6.6 min  discounts 40  pruning
+[20:20:45]  53.0%  159000000 iterations  364047/s  elapsed 7.3 min  eta 6.5 min  discounts 40  pruning
+[20:20:52]  54.0%  162000000 iterations  364996/s  elapsed 7.4 min  eta 6.3 min  discounts 40  pruning
+[20:20:59]  55.0%  165000000 iterations  365949/s  elapsed 7.5 min  eta 6.1 min  discounts 40  pruning
+[20:21:06]  56.0%  168000000 iterations  366910/s  elapsed 7.6 min  eta 6.0 min  discounts 40  pruning
+[20:21:13]  57.0%  171000000 iterations  367860/s  elapsed 7.7 min  eta 5.8 min  discounts 40  pruning
+[20:21:20]  58.0%  174000000 iterations  368804/s  elapsed 7.9 min  eta 5.7 min  discounts 40  pruning
+[20:21:27]  59.0%  177000000 iterations  369618/s  elapsed 8.0 min  eta 5.5 min  discounts 40  pruning
+[20:21:34]  60.0%  180000000 iterations  370520/s  elapsed 8.1 min  eta 5.4 min  discounts 40  pruning
+[20:21:41]  61.0%  183000000 iterations  371445/s  elapsed 8.2 min  eta 5.2 min  discounts 40  pruning
+[20:21:47]  62.0%  186000000 iterations  372430/s  elapsed 8.3 min  eta 5.1 min  discounts 40  pruning
+[20:21:54]  63.0%  189000000 iterations  373402/s  elapsed 8.4 min  eta 5.0 min  discounts 40  pruning
+[20:22:01]  64.0%  192000000 iterations  374344/s  elapsed 8.5 min  eta 4.8 min  discounts 40  pruning
+[20:22:07]  65.0%  195000000 iterations  375334/s  elapsed 8.7 min  eta 4.7 min  discounts 40  pruning
+[20:22:14]  66.0%  198000000 iterations  376282/s  elapsed 8.8 min  eta 4.5 min  discounts 40  pruning
+[20:22:21]  67.0%  201000000 iterations  377244/s  elapsed 8.9 min  eta 4.4 min  discounts 40  pruning
+[20:22:27]  68.0%  204000000 iterations  378148/s  elapsed 9.0 min  eta 4.2 min  discounts 40  pruning
+[20:22:34]  69.0%  207000000 iterations  379073/s  elapsed 9.1 min  eta 4.1 min  discounts 40  pruning
+[20:22:41]  70.0%  210000000 iterations  379977/s  elapsed 9.2 min  eta 3.9 min  discounts 40  pruning
+[20:22:47]  71.0%  213000000 iterations  380851/s  elapsed 9.3 min  eta 3.8 min  discounts 40  pruning
+[20:22:54]  72.0%  216000000 iterations  381757/s  elapsed 9.4 min  eta 3.7 min  discounts 40  pruning
+[20:23:00]  73.0%  219000000 iterations  382680/s  elapsed 9.5 min  eta 3.5 min  discounts 40  pruning
+[20:23:07]  74.0%  222000000 iterations  383584/s  elapsed 9.6 min  eta 3.4 min  discounts 40  pruning
+[20:23:13]  75.0%  225000000 iterations  384432/s  elapsed 9.8 min  eta 3.3 min  discounts 40  pruning
+[20:23:20]  76.0%  228000000 iterations  385303/s  elapsed 9.9 min  eta 3.1 min  discounts 40  pruning
+[20:23:26]  77.0%  231000000 iterations  386201/s  elapsed 10.0 min  eta 3.0 min  discounts 40  pruning
+[20:23:32]  78.0%  234000000 iterations  387109/s  elapsed 10.1 min  eta 2.8 min  discounts 40  pruning
+[20:23:39]  79.0%  237000000 iterations  388042/s  elapsed 10.2 min  eta 2.7 min  discounts 40  pruning
+[20:23:45]  80.0%  240000000 iterations  388892/s  elapsed 10.3 min  eta 2.6 min  discounts 40  pruning
+[20:23:51]  81.0%  243000000 iterations  389681/s  elapsed 10.4 min  eta 2.4 min  discounts 40  pruning
+[20:23:58]  82.0%  246000000 iterations  390540/s  elapsed 10.5 min  eta 2.3 min  discounts 40  pruning
+[20:24:04]  83.0%  249000000 iterations  391371/s  elapsed 10.6 min  eta 2.2 min  discounts 40  pruning
+[20:24:10]  84.0%  252000000 iterations  392199/s  elapsed 10.7 min  eta 2.0 min  discounts 40  pruning
+[20:24:17]  85.0%  255000000 iterations  393053/s  elapsed 10.8 min  eta 1.9 min  discounts 40  pruning
+[20:24:23]  86.0%  258000000 iterations  393930/s  elapsed 10.9 min  eta 1.8 min  discounts 40  pruning
+[20:24:29]  87.0%  261000000 iterations  394764/s  elapsed 11.0 min  eta 1.6 min  discounts 40  pruning
+[20:24:35]  88.0%  264000000 iterations  395630/s  elapsed 11.1 min  eta 1.5 min  discounts 40  pruning
+[20:24:41]  89.0%  267000000 iterations  396483/s  elapsed 11.2 min  eta 1.4 min  discounts 40  pruning
+[20:24:47]  90.0%  270000000 iterations  397325/s  elapsed 11.3 min  eta 1.3 min  discounts 40  pruning
+[20:24:54]  91.0%  273000000 iterations  398094/s  elapsed 11.4 min  eta 1.1 min  discounts 40  pruning
+[20:25:00]  92.0%  276000000 iterations  398901/s  elapsed 11.5 min  eta 1.0 min  discounts 40  pruning
+[20:25:06]  93.0%  279000000 iterations  399697/s  elapsed 11.6 min  eta 0.9 min  discounts 40  pruning
+[20:25:12]  94.0%  282000000 iterations  400512/s  elapsed 11.7 min  eta 0.7 min  discounts 40  pruning
+[20:25:18]  95.0%  285000000 iterations  401356/s  elapsed 11.8 min  eta 0.6 min  discounts 40  pruning
+[20:25:24]  96.0%  288000000 iterations  402167/s  elapsed 11.9 min  eta 0.5 min  discounts 40  pruning
+[20:25:30]  97.0%  291000000 iterations  403023/s  elapsed 12.0 min  eta 0.4 min  discounts 40  pruning
+[20:25:36]  98.0%  294000000 iterations  403789/s  elapsed 12.1 min  eta 0.2 min  discounts 40  pruning
+[20:25:42]  99.0%  297000000 iterations  404587/s  elapsed 12.2 min  eta 0.1 min  discounts 40  pruning
+[20:25:48] 100.0%  300000000 iterations  405369/s  elapsed 12.3 min  eta 0.0 min  discounts 40  pruning
+[20:25:48] trained 300000000 iterations in 12.3 min
+[20:25:48] exported /home/johnny/Workspace/heads-up-poker-ai-engine/strategies/v1a/s200 (26472769 entries) in 0.0s
+=== v1a: all depths done

@@ -1,0 +1,26 @@
+=== menu wide-flop
+[04:02:36] run bench-wide-flop stack 200 (100bb), abstraction a10k [169, 10000, 5000, 2000], menu wide-flop: [144, 3784, 21400, 87456] decision nodes, 849036501 entries (12.65 GiB), 20 threads, target 1000000000 iterations
+[04:02:49]   0.5%  5000000 iterations  383455/s  elapsed 0.2 min  eta 43.2 min  discounts 1
+[04:03:00]   1.0%  10000000 iterations  408189/s  elapsed 0.4 min  eta 40.4 min  discounts 2
+[04:03:12]   1.5%  15000000 iterations  409938/s  elapsed 0.6 min  eta 40.0 min  discounts 3
+[04:03:26]   2.0%  20000000 iterations  400578/s  elapsed 0.8 min  eta 40.8 min  discounts 4
+[04:03:40]   2.5%  25000000 iterations  387836/s  elapsed 1.1 min  eta 41.9 min  discounts 5
+[04:03:55]   3.0%  30000000 iterations  375794/s  elapsed 1.3 min  eta 43.0 min  discounts 6
+[04:04:11]   3.5%  35000000 iterations  366449/s  elapsed 1.6 min  eta 43.9 min  discounts 7
+[04:04:28]   4.0%  40000000 iterations  357148/s  elapsed 1.9 min  eta 44.8 min  discounts 8
+[04:04:45]   4.5%  45000000 iterations  348815/s  elapsed 2.2 min  eta 45.6 min  discounts 9
+[04:05:02]   5.0%  50000000 iterations  341154/s  elapsed 2.4 min  eta 46.4 min  discounts 10
+[04:05:20]   5.5%  55000000 iterations  333594/s  elapsed 2.7 min  eta 47.2 min  discounts 11
+[04:05:39]   6.0%  60000000 iterations  326964/s  elapsed 3.1 min  eta 47.9 min  discounts 12
+[04:05:58]   6.5%  65000000 iterations  320497/s  elapsed 3.4 min  eta 48.6 min  discounts 13
+[04:06:18]   7.0%  70000000 iterations  314611/s  elapsed 3.7 min  eta 49.3 min  discounts 14
+[04:06:38]   7.5%  75000000 iterations  309325/s  elapsed 4.0 min  eta 49.8 min  discounts 15
+[04:06:59]   8.0%  80000000 iterations  303953/s  elapsed 4.4 min  eta 50.4 min  discounts 16
+[04:07:19]   8.5%  85000000 iterations  299787/s  elapsed 4.7 min  eta 50.9 min  discounts 17
+[04:07:40]   9.0%  90000000 iterations  295698/s  elapsed 5.1 min  eta 51.3 min  discounts 18
+[04:08:01]   9.5%  95000000 iterations  291958/s  elapsed 5.4 min  eta 51.7 min  discounts 19
+[04:08:22]  10.0%  100000000 iterations  288618/s  elapsed 5.8 min  eta 52.0 min  discounts 20
+[04:08:44]  10.5%  105000000 iterations  285171/s  elapsed 6.1 min  eta 52.3 min  discounts 21
+[04:09:06]  11.0%  110000000 iterations  281810/s  elapsed 6.5 min  eta 52.6 min  discounts 22
+[04:09:28]  11.5%  115000000 iterations  278847/s  elapsed 6.9 min  eta 52.9 min  discounts 23
+bench done

@@ -1,0 +1,91 @@
+[04:21:13] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.7s to load)
+[04:21:13] v1c-live-river-cal vs Slumbot: 10000 hands over 3 session(s); hands logged to /home/johnny/Workspace/heads-up-poker-ai-engine/logs/slumbot-v1c-live-river-cal.jsonl
+[04:21:58] 100 hands: -311.5 ± 432.3 bb/100 (vs Slumbot's baseline -389.0 ± 455.4 bb/100)  321 decisions, 0 fallbacks, 1.34 s/hand
+[04:22:44] 200 hands: -81.5 ± 239.2 bb/100 (vs Slumbot's baseline -253.5 ± 368.8 bb/100)  631 decisions, 0 fallbacks, 1.36 s/hand
+[04:23:28] 300 hands: -48.5 ± 168.2 bb/100 (vs Slumbot's baseline -154.0 ± 253.1 bb/100)  936 decisions, 0 fallbacks, 1.34 s/hand
+[04:26:59] 400 hands: +22.8 ± 136.3 bb/100 (vs Slumbot's baseline -97.5 ± 195.3 bb/100)  1240 decisions, 0 fallbacks, 2.59 s/hand
+[04:27:55] 500 hands: +130.1 ± 160.9 bb/100 (vs Slumbot's baseline -35.3 ± 166.3 bb/100)  1532 decisions, 2 fallbacks, 2.41 s/hand
+[04:28:36] 600 hands: +47.5 ± 152.4 bb/100 (vs Slumbot's baseline -79.8 ± 155.0 bb/100)  1810 decisions, 2 fallbacks, 2.21 s/hand
+[04:29:17] 700 hands: +65.8 ± 137.5 bb/100 (vs Slumbot's baseline -54.4 ± 135.4 bb/100)  2087 decisions, 2 fallbacks, 2.07 s/hand
+[04:30:01] 800 hands: +70.1 ± 123.4 bb/100 (vs Slumbot's baseline -51.4 ± 123.4 bb/100)  2388 decisions, 2 fallbacks, 1.98 s/hand
+[04:30:40] 900 hands: +47.8 ± 110.7 bb/100 (vs Slumbot's baseline -68.7 ± 111.2 bb/100)  2652 decisions, 2 fallbacks, 1.89 s/hand
+[04:31:27] 1000 hands: +10.2 ± 111.3 bb/100 (vs Slumbot's baseline -94.9 ± 104.9 bb/100)  2971 decisions, 5 fallbacks, 1.84 s/hand
+[04:32:08] 1100 hands: -1.0 ± 108.6 bb/100 (vs Slumbot's baseline -65.9 ± 104.8 bb/100)  3258 decisions, 5 fallbacks, 1.78 s/hand
+[04:32:52] 1200 hands: -5.1 ± 100.4 bb/100 (vs Slumbot's baseline -66.1 ± 97.0 bb/100)  3560 decisions, 5 fallbacks, 1.75 s/hand
+[04:33:33] 1300 hands: -12.8 ± 93.4 bb/100 (vs Slumbot's baseline -75.8 ± 90.1 bb/100)  3839 decisions, 5 fallbacks, 1.71 s/hand
+[04:34:15] 1400 hands: -14.9 ± 87.3 bb/100 (vs Slumbot's baseline -83.4 ± 89.0 bb/100)  4125 decisions, 5 fallbacks, 1.68 s/hand
+[04:34:58] 1500 hands: -20.0 ± 85.6 bb/100 (vs Slumbot's baseline -91.2 ± 84.3 bb/100)  4420 decisions, 5 fallbacks, 1.65 s/hand
+[04:35:40] 1600 hands: -28.1 ± 82.8 bb/100 (vs Slumbot's baseline -80.0 ± 79.8 bb/100)  4704 decisions, 5 fallbacks, 1.62 s/hand
+[04:36:23] 1700 hands: -26.8 ± 79.5 bb/100 (vs Slumbot's baseline -78.6 ± 76.3 bb/100)  5007 decisions, 5 fallbacks, 1.61 s/hand
+[04:37:04] 1800 hands: -37.0 ± 78.7 bb/100 (vs Slumbot's baseline -60.5 ± 75.9 bb/100)  5295 decisions, 8 fallbacks, 1.58 s/hand
+[04:40:42] session 2: hand failed: slumbot act: curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to slumbot.com:443
+[04:41:41] session 0: hand failed: slumbot new_hand: bad JSON (expected value at line 1 column 1): <html>
+<head><title>500 Internal Server Error</title></head>
+<body>
+<center><h1>500 Internal Server Error</h1></center>
+<hr><center>nginx/1.18.0 (Ubuntu)</center>
+</body>
+</html>
+
+[04:43:23] session 1: hand failed: slumbot act: curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received
+[04:47:02] 1900 hands: -37.4 ± 75.2 bb/100 (vs Slumbot's baseline -63.8 ± 72.5 bb/100)  5590 decisions, 8 fallbacks, 2.44 s/hand
+[04:52:01] session 2: hand failed: slumbot act: bad JSON (expected value at line 1 column 1): <html>
+<head><title>500 Internal Server Error</title></head>
+<body>
+<center><h1>500 Internal Server Error</h1></center>
+<hr><center>nginx/1.18.0 (Ubuntu)</center>
+</body>
+</html>
+
+[04:54:56] 2000 hands: -39.5 ± 71.7 bb/100 (vs Slumbot's baseline -58.7 ± 69.3 bb/100)  5871 decisions, 8 fallbacks, 3.03 s/hand
+[05:01:42] 2100 hands: -26.7 ± 71.2 bb/100 (vs Slumbot's baseline -45.7 ± 69.1 bb/100)  6153 decisions, 8 fallbacks, 3.47 s/hand
+[05:03:37] 2200 hands: -13.8 ± 70.8 bb/100 (vs Slumbot's baseline -49.8 ± 66.6 bb/100)  6435 decisions, 8 fallbacks, 3.47 s/hand
+[05:04:18] 2300 hands: -14.2 ± 68.8 bb/100 (vs Slumbot's baseline -43.1 ± 64.8 bb/100)  6721 decisions, 8 fallbacks, 3.37 s/hand
+[05:05:01] 2400 hands: -26.6 ± 68.7 bb/100 (vs Slumbot's baseline -50.4 ± 64.5 bb/100)  7021 decisions, 11 fallbacks, 3.28 s/hand
+[05:05:40] 2500 hands: -23.2 ± 66.3 bb/100 (vs Slumbot's baseline -49.0 ± 62.4 bb/100)  7287 decisions, 11 fallbacks, 3.20 s/hand
+[05:06:19] 2600 hands: -19.8 ± 64.2 bb/100 (vs Slumbot's baseline -52.4 ± 61.3 bb/100)  7560 decisions, 11 fallbacks, 3.12 s/hand
+[05:06:58] 2700 hands: -7.1 ± 62.8 bb/100 (vs Slumbot's baseline -39.2 ± 61.9 bb/100)  7843 decisions, 11 fallbacks, 3.05 s/hand
+[05:07:34] 2800 hands: -7.0 ± 61.0 bb/100 (vs Slumbot's baseline -40.6 ± 60.1 bb/100)  8089 decisions, 11 fallbacks, 2.98 s/hand
+[05:08:15] 2900 hands: -12.1 ± 60.5 bb/100 (vs Slumbot's baseline -37.8 ± 58.4 bb/100)  8375 decisions, 14 fallbacks, 2.92 s/hand
+[05:08:53] 3000 hands: -15.6 ± 59.1 bb/100 (vs Slumbot's baseline -35.7 ± 56.7 bb/100)  8640 decisions, 14 fallbacks, 2.86 s/hand
+[05:09:34] 3100 hands: -8.9 ± 57.9 bb/100 (vs Slumbot's baseline -39.4 ± 55.3 bb/100)  8921 decisions, 14 fallbacks, 2.81 s/hand
+[05:10:13] 3200 hands: -18.6 ± 60.4 bb/100 (vs Slumbot's baseline -41.4 ± 55.5 bb/100)  9212 decisions, 15 fallbacks, 2.76 s/hand
+[05:10:54] 3300 hands: -5.1 ± 61.1 bb/100 (vs Slumbot's baseline -38.6 ± 54.2 bb/100)  9499 decisions, 15 fallbacks, 2.71 s/hand
+[05:11:34] 3400 hands: -11.5 ± 60.9 bb/100 (vs Slumbot's baseline -38.8 ± 53.0 bb/100)  9786 decisions, 15 fallbacks, 2.67 s/hand
+[05:12:19] 3500 hands: -10.8 ± 59.4 bb/100 (vs Slumbot's baseline -41.5 ± 51.9 bb/100)  10091 decisions, 15 fallbacks, 2.63 s/hand
+[05:12:55] 3600 hands: -6.1 ± 58.8 bb/100 (vs Slumbot's baseline -42.6 ± 50.6 bb/100)  10337 decisions, 17 fallbacks, 2.58 s/hand
+[05:13:39] 3700 hands: -4.8 ± 57.6 bb/100 (vs Slumbot's baseline -37.8 ± 49.5 bb/100)  10641 decisions, 20 fallbacks, 2.55 s/hand
+[05:14:22] 3800 hands: -0.7 ± 56.2 bb/100 (vs Slumbot's baseline -36.2 ± 48.5 bb/100)  10932 decisions, 20 fallbacks, 2.52 s/hand
+[05:15:05] 3900 hands: -6.3 ± 56.1 bb/100 (vs Slumbot's baseline -36.6 ± 47.5 bb/100)  11233 decisions, 20 fallbacks, 2.49 s/hand
+[05:15:47] 4000 hands: -7.4 ± 56.6 bb/100 (vs Slumbot's baseline -39.3 ± 47.5 bb/100)  11524 decisions, 20 fallbacks, 2.46 s/hand
+[05:16:32] 4100 hands: -5.6 ± 55.6 bb/100 (vs Slumbot's baseline -33.9 ± 49.2 bb/100)  11837 decisions, 20 fallbacks, 2.43 s/hand
+[05:17:18] 4200 hands: -10.6 ± 55.5 bb/100 (vs Slumbot's baseline -35.3 ± 48.3 bb/100)  12153 decisions, 20 fallbacks, 2.40 s/hand
+[05:17:58] 4300 hands: -4.5 ± 55.3 bb/100 (vs Slumbot's baseline -36.0 ± 48.6 bb/100)  12431 decisions, 20 fallbacks, 2.38 s/hand
+[05:18:39] 4400 hands: -3.2 ± 54.1 bb/100 (vs Slumbot's baseline -35.4 ± 47.8 bb/100)  12720 decisions, 20 fallbacks, 2.35 s/hand
+[05:19:24] 4500 hands: -1.7 ± 53.3 bb/100 (vs Slumbot's baseline -33.0 ± 47.8 bb/100)  13021 decisions, 20 fallbacks, 2.33 s/hand
+[05:20:02] 4600 hands: +4.2 ± 52.9 bb/100 (vs Slumbot's baseline -31.5 ± 46.9 bb/100)  13286 decisions, 20 fallbacks, 2.30 s/hand
+[05:20:41] 4700 hands: +5.5 ± 51.8 bb/100 (vs Slumbot's baseline -31.8 ± 46.0 bb/100)  13564 decisions, 20 fallbacks, 2.28 s/hand
+[05:21:21] 4800 hands: +7.6 ± 50.9 bb/100 (vs Slumbot's baseline -27.9 ± 45.3 bb/100)  13836 decisions, 21 fallbacks, 2.25 s/hand
+[05:22:03] 4900 hands: +5.3 ± 49.9 bb/100 (vs Slumbot's baseline -28.7 ± 44.6 bb/100)  14126 decisions, 21 fallbacks, 2.23 s/hand
+[05:22:45] 5000 hands: +6.4 ± 49.0 bb/100 (vs Slumbot's baseline -27.0 ± 43.9 bb/100)  14414 decisions, 21 fallbacks, 2.21 s/hand
+[05:23:22] 5100 hands: +6.9 ± 48.2 bb/100 (vs Slumbot's baseline -25.8 ± 43.2 bb/100)  14674 decisions, 21 fallbacks, 2.19 s/hand
+[05:24:07] 5200 hands: +5.3 ± 47.4 bb/100 (vs Slumbot's baseline -30.6 ± 42.6 bb/100)  14984 decisions, 21 fallbacks, 2.18 s/hand
+[05:24:50] 5300 hands: +5.9 ± 46.7 bb/100 (vs Slumbot's baseline -32.3 ± 42.2 bb/100)  15278 decisions, 21 fallbacks, 2.16 s/hand
+[05:25:32] 5400 hands: +13.2 ± 47.0 bb/100 (vs Slumbot's baseline -26.8 ± 42.3 bb/100)  15568 decisions, 21 fallbacks, 2.14 s/hand
+[05:26:12] 5500 hands: +8.9 ± 46.4 bb/100 (vs Slumbot's baseline -26.5 ± 41.9 bb/100)  15843 decisions, 21 fallbacks, 2.13 s/hand
+[05:26:47] 5600 hands: +11.0 ± 45.7 bb/100 (vs Slumbot's baseline -26.4 ± 41.4 bb/100)  16082 decisions, 21 fallbacks, 2.11 s/hand
+[05:27:31] 5700 hands: +11.7 ± 45.8 bb/100 (vs Slumbot's baseline -24.0 ± 40.9 bb/100)  16391 decisions, 21 fallbacks, 2.09 s/hand
+[05:28:12] 5800 hands: +14.7 ± 46.7 bb/100 (vs Slumbot's baseline -20.2 ± 41.6 bb/100)  16674 decisions, 21 fallbacks, 2.08 s/hand
+[05:28:56] 5900 hands: +12.9 ± 46.6 bb/100 (vs Slumbot's baseline -21.6 ± 41.1 bb/100)  16986 decisions, 24 fallbacks, 2.07 s/hand
+[05:29:38] 6000 hands: +14.2 ± 46.0 bb/100 (vs Slumbot's baseline -27.2 ± 41.2 bb/100)  17279 decisions, 27 fallbacks, 2.05 s/hand
+[05:30:21] 6100 hands: +8.8 ± 45.8 bb/100 (vs Slumbot's baseline -27.6 ± 40.6 bb/100)  17574 decisions, 29 fallbacks, 2.04 s/hand
+[05:31:00] 6200 hands: +8.7 ± 45.2 bb/100 (vs Slumbot's baseline -28.3 ± 40.1 bb/100)  17846 decisions, 29 fallbacks, 2.03 s/hand
+[05:31:38] 6300 hands: +7.6 ± 44.6 bb/100 (vs Slumbot's baseline -25.9 ± 39.5 bb/100)  18115 decisions, 29 fallbacks, 2.01 s/hand
+[05:32:25] 6400 hands: +1.0 ± 44.5 bb/100 (vs Slumbot's baseline -25.3 ± 39.0 bb/100)  18428 decisions, 29 fallbacks, 2.00 s/hand
+[05:33:06] 6500 hands: -2.6 ± 44.4 bb/100 (vs Slumbot's baseline -28.5 ± 38.6 bb/100)  18717 decisions, 29 fallbacks, 1.99 s/hand
+[05:33:46] 6600 hands: -3.0 ± 44.3 bb/100 (vs Slumbot's baseline -33.3 ± 38.4 bb/100)  18995 decisions, 29 fallbacks, 1.98 s/hand
+[05:34:25] 6700 hands: -1.4 ± 44.4 bb/100 (vs Slumbot's baseline -34.7 ± 38.0 bb/100)  19260 decisions, 30 fallbacks, 1.97 s/hand
+[05:35:08] 6800 hands: -0.8 ± 43.9 bb/100 (vs Slumbot's baseline -33.3 ± 37.5 bb/100)  19551 decisions, 30 fallbacks, 1.96 s/hand
+[05:35:47] 6900 hands: -5.1 ± 44.0 bb/100 (vs Slumbot's baseline -33.8 ± 37.1 bb/100)  19826 decisions, 32 fallbacks, 1.95 s/hand
+[05:36:29] 7000 hands: -9.7 ± 44.4 bb/100 (vs Slumbot's baseline -34.2 ± 36.8 bb/100)  20127 decisions, 35 fallbacks, 1.94 s/hand
+[05:37:09] 7100 hands: -9.8 ± 43.9 bb/100 (vs Slumbot's baseline -33.1 ± 36.4 bb/100)  20404 decisions, 35 fallbacks, 1.92 s/hand

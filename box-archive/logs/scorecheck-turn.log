@@ -1,0 +1,9 @@
+[14:01:27] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (6.3s to load)
+[14:01:31] engine v1a: abstraction a200 [169, 200, 200, 200], stacks [200] (4.6s to load)
+[14:06:23] 300 spots (85 river) in 292.1s
+[14:06:26] 1. table_play_all vs table_play: largest difference in any hand's action probability 0.00e0 (should be ~0)
+[14:06:26] 2. Q vs an independent exact walk (decide_mode + the rules engine's payouts): 1413 actions, largest relative difference 7.11e-15, 0 above 1e-6 (should be 0)
+[14:06:26] 3. opponent's exact range vs its likelihood hand by hand through decide_mode: largest difference 3.33e-16 (should be ~0)
+[14:06:26]    opponent's real hand in its exact range, % of 300 spots per tenth (10 each): 11 11 13 9 8 7 11 10 10 11
+[14:06:26] 4. scoring one river decision (every option): median 0.4 ms, 90th percentile 3.5 ms, max 6.4 ms (85 spots, threads busy)
+[14:06:26] 4. scoring one turn decision (every option): median 124.9 ms, 90th percentile 275.6 ms, max 624.8 ms (215 spots, threads busy)

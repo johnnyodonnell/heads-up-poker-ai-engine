@@ -1,0 +1,28 @@
+[08:24:26] v1c vs run:v1c      +0.0 ±   0.0 bb/100  (100000 hands, Full stacks, 528456 decisions, 0 fallbacks, 0.1s)
+[08:24:26] v1c vs run:v1a      +8.7 ±   5.6 bb/100  (100000 hands, Full stacks, 532858 decisions, 0 fallbacks, 0.1s)
+[08:43:58] v1c (live river) vs run:v1c  scored live - table:   +3.26 ±  1.29 bb/100 (opponent's range),   +2.84 ±  2.88 (its real hand; difference +0.41 ± 2.65); 35543 decisions scored, 0 without a range, 0 range misses
+[08:43:58] v1c (live river) vs run:v1c      +3.1 ±   3.7 bb/100  (100000 hands, Full stacks, 528074 decisions, 0 fallbacks, 1163.1s)
+[09:03:46] v1c (live river) vs run:v1a  scored live - table:   +1.46 ±  1.40 bb/100 (opponent's range),   +1.29 ±  3.02 (its real hand; difference +0.17 ± 2.74); 36279 decisions scored, 0 without a range, 0 range misses
+[09:03:46] v1c (live river) vs run:v1a      +8.1 ±   5.8 bb/100  (100000 hands, Full stacks, 532419 decisions, 7 fallbacks, 1188.6s)
+[09:03:52] v1c vs station    +205.6 ±  28.2 bb/100  (10000 hands, Full stacks, 38419 decisions, 0 fallbacks, 0.0s)
+[09:03:52] v1c vs maniac     +278.3 ±  59.1 bb/100  (10000 hands, Full stacks, 27527 decisions, 1146 fallbacks, 0.0s)
+[09:03:52] v1c vs nit         +37.1 ±  11.2 bb/100  (10000 hands, Full stacks, 7559 decisions, 77 fallbacks, 0.0s)
+[09:03:52] v1c vs shover     +135.6 ±  23.3 bb/100  (10000 hands, Full stacks, 14476 decisions, 0 fallbacks, 0.0s)
+[09:03:52] v1c vs minbet     +464.8 ±  52.9 bb/100  (10000 hands, Full stacks, 39039 decisions, 2505 fallbacks, 0.1s)
+[09:03:52] v1c vs overbet     +63.2 ±  44.6 bb/100  (10000 hands, Full stacks, 19089 decisions, 1130 fallbacks, 0.1s)
+[09:03:53] v1c vs random     +188.6 ±  37.8 bb/100  (10000 hands, Full stacks, 17228 decisions, 912 fallbacks, 0.1s)
+[09:09:16] v1c (live river) vs station    +189.7 ±  27.4 bb/100  (10000 hands, Full stacks, 38419 decisions, 0 fallbacks, 318.5s)
+[09:09:25] v1c (live river) vs maniac     +339.3 ±  59.9 bb/100  (10000 hands, Full stacks, 27515 decisions, 1146 fallbacks, 9.1s)
+[09:09:35] v1c (live river) vs nit         +37.9 ±  11.4 bb/100  (10000 hands, Full stacks, 7561 decisions, 69 fallbacks, 10.6s)
+[09:09:36] v1c (live river) vs shover     +135.6 ±  23.3 bb/100  (10000 hands, Full stacks, 14476 decisions, 0 fallbacks, 0.0s)
+[09:12:13] v1c (live river) vs minbet     +372.5 ±  49.4 bb/100  (10000 hands, Full stacks, 39344 decisions, 1764 fallbacks, 157.6s)
+[09:12:13] v1c (live river) vs overbet     +63.2 ±  44.6 bb/100  (10000 hands, Full stacks, 19089 decisions, 1130 fallbacks, 0.1s)
+[09:12:40] v1c (live river) vs random     +258.2 ±  38.4 bb/100  (10000 hands, Full stacks, 17203 decisions, 665 fallbacks, 26.6s)
+[09:32:35] v1c (live turn) vs station    +160.5 ±  54.2 bb/100  (2000 hands, Full stacks, 7689 decisions, 0 fallbacks, 1896 turn solves (1239 on the GPU), 1189.6s)
+[09:36:26] v1c (live turn) vs maniac     +387.3 ± 134.6 bb/100  (2000 hands, Full stacks, 5485 decisions, 221 fallbacks, 560 turn solves (376 on the GPU), 231.0s)
+[09:51:02] v1c (live turn) vs minbet     +380.8 ± 116.3 bb/100  (2000 hands, Full stacks, 8206 decisions, 230 fallbacks, 1408 turn solves (956 on the GPU), 876.0s)
+[11:49:03] v1c (live turn) vs run:v1c  scored live - table:   +3.27 ±  2.99 bb/100 (opponent's range),   +8.56 ±  7.32 (its real hand; difference -5.28 ± 6.78); 21145 decisions scored, 0 without a range, 0 range misses
+[11:49:03] v1c (live turn) vs run:v1c     +18.4 ±   9.7 bb/100  (24000 hands, Full stacks, 128803 decisions, 5 fallbacks, 12094 turn solves (8160 on the GPU), 7072.5s)
+[13:48:34] v1c (live turn) vs run:v1a  scored live - table:   -0.19 ±  3.13 bb/100 (opponent's range),  +11.01 ±  7.37 (its real hand; difference -11.20 ± 6.51); 21475 decisions scored, 0 without a range, 0 range misses
+[13:48:34] v1c (live turn) vs run:v1a     +10.3 ±  12.2 bb/100  (24000 hands, Full stacks, 129959 decisions, 6 fallbacks, 12238 turn solves (8245 on the GPU), 7170.8s)
+=== panel done

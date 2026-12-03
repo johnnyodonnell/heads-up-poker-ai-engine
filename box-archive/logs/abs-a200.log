@@ -1,0 +1,105 @@
+[19:43:17] building abstraction a200 [169, 200, 200, 200] (fit boards [1500, 2000, 2000]) -> /home/johnny/Workspace/heads-up-poker-ai-engine/data/a200
+[19:43:17] OCHS opponent clusters in 0.5s
+[19:43:17] flop: 200 buckets
+[19:44:22]   1764000 sample points from 1500 boards in 65.0s
+[19:44:23]   k-means iter 0: mean L1 182.85, 1764000 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 1: mean L1 157.62, 398016 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 2: mean L1 153.29, 185660 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 3: mean L1 151.56, 122014 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 4: mean L1 150.66, 91388 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 5: mean L1 150.06, 71547 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 6: mean L1 149.57, 59134 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 7: mean L1 149.23, 51184 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 8: mean L1 148.97, 45446 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 9: mean L1 148.78, 42828 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 10: mean L1 148.62, 40070 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 11: mean L1 148.45, 34641 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 12: mean L1 148.27, 32510 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 13: mean L1 148.21, 29712 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 14: mean L1 148.14, 29151 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 15: mean L1 148.10, 27019 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 16: mean L1 148.02, 24811 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 17: mean L1 147.95, 23039 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 18: mean L1 147.89, 20019 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 19: mean L1 147.82, 18438 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 20: mean L1 147.79, 17907 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 21: mean L1 147.75, 17834 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 22: mean L1 147.71, 17583 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 23: mean L1 147.67, 16547 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 24: mean L1 147.61, 14447 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 25: mean L1 147.55, 13568 reassigned, 0 empty re-seeded
+[19:44:23]   k-means iter 26: mean L1 147.49, 12855 reassigned, 0 empty re-seeded
+[19:44:24]   k-means iter 27: mean L1 147.47, 11658 reassigned, 0 empty re-seeded
+[19:44:24]   k-means iter 28: mean L1 147.44, 11148 reassigned, 0 empty re-seeded
+[19:44:24]   k-means iter 29: mean L1 147.44, 9869 reassigned, 0 empty re-seeded
+[19:44:24]   fitted 200 centers in 1.2s
+[20:00:54]   assigned 22100 boards in 990.6s
+[20:00:54] turn: 200 buckets
+[20:00:58]   2256000 sample points from 2000 boards in 3.6s
+[20:00:58]   k-means iter 0: mean L1 191.04, 2256000 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 1: mean L1 183.83, 501882 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 2: mean L1 178.63, 248177 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 3: mean L1 176.04, 170879 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 4: mean L1 173.89, 129202 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 5: mean L1 172.68, 99088 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 6: mean L1 171.86, 85622 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 7: mean L1 171.34, 74801 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 8: mean L1 170.78, 61880 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 9: mean L1 170.38, 48611 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 10: mean L1 170.12, 41701 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 11: mean L1 169.88, 36787 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 12: mean L1 169.70, 35053 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 13: mean L1 169.61, 34957 reassigned, 0 empty re-seeded
+[20:00:58]   k-means iter 14: mean L1 169.51, 27879 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 15: mean L1 169.48, 22531 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 16: mean L1 169.33, 21041 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 17: mean L1 169.31, 17017 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 18: mean L1 169.29, 13629 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 19: mean L1 169.21, 12874 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 20: mean L1 169.14, 14575 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 21: mean L1 169.10, 15375 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 22: mean L1 169.07, 15503 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 23: mean L1 169.04, 14517 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 24: mean L1 168.97, 15251 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 25: mean L1 168.88, 15144 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 26: mean L1 168.82, 14125 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 27: mean L1 168.74, 16406 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 28: mean L1 168.69, 16896 reassigned, 0 empty re-seeded
+[20:00:59]   k-means iter 29: mean L1 168.65, 14611 reassigned, 0 empty re-seeded
+[20:00:59]   fitted 200 centers in 1.4s
+[20:09:23]   assigned 270725 boards in 503.9s
+[20:09:23] river: 200 buckets
+[20:09:23]   2162000 sample points from 2000 boards in 0.0s
+[20:09:23]   k-means iter 0: mean L1 103.96, 2162000 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 1: mean L1 94.78, 574348 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 2: mean L1 92.02, 328763 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 3: mean L1 90.60, 241749 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 4: mean L1 89.80, 186755 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 5: mean L1 89.33, 145592 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 6: mean L1 89.02, 127199 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 7: mean L1 88.81, 108562 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 8: mean L1 88.70, 97477 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 9: mean L1 88.59, 84545 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 10: mean L1 88.51, 74657 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 11: mean L1 88.50, 70823 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 12: mean L1 88.42, 65501 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 13: mean L1 88.41, 60835 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 14: mean L1 88.36, 57857 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 15: mean L1 88.30, 55640 reassigned, 0 empty re-seeded
+[20:09:23]   k-means iter 16: mean L1 88.26, 54266 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 17: mean L1 88.23, 53479 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 18: mean L1 88.18, 51094 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 19: mean L1 88.13, 46705 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 20: mean L1 88.09, 43306 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 21: mean L1 88.08, 40924 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 22: mean L1 88.08, 36900 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 23: mean L1 88.06, 35365 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 24: mean L1 88.04, 35777 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 25: mean L1 88.06, 33096 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 26: mean L1 88.06, 31214 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 27: mean L1 88.05, 28479 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 28: mean L1 88.07, 25635 reassigned, 0 empty re-seeded
+[20:09:24]   k-means iter 29: mean L1 88.09, 25359 reassigned, 0 empty re-seeded
+[20:09:24]   fitted 200 centers in 0.6s
+[20:10:05]   assigned 2598960 boards in 40.9s
+[20:10:07] done in 26.8 min

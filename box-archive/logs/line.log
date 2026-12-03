@@ -1,0 +1,10 @@
+line 0.1 [23:07:13] v1c (live river) vs maniac     +688.6 ± 171.6 bb/100  (4000 hands, Fixed(400) stacks, 11131 decisions, 550 fallbacks, 6.4s)
+line 0.1 [23:08:29] v1c (live river) vs minbet     +736.6 ± 138.1 bb/100  (4000 hands, Fixed(400) stacks, 15601 decisions, 672 fallbacks, 75.9s)
+line 0.1 [23:12:59] v1c (live river) vs run:v1c      +0.0 ±  20.3 bb/100  (20000 hands, Fixed(400) stacks, 104718 decisions, 0 fallbacks, 266.2s)
+line 0.25 [23:13:10] v1c (live river) vs maniac     +744.2 ± 172.8 bb/100  (4000 hands, Fixed(400) stacks, 11131 decisions, 550 fallbacks, 6.5s)
+line 0.25 [23:14:26] v1c (live river) vs minbet     +729.8 ± 141.2 bb/100  (4000 hands, Fixed(400) stacks, 15585 decisions, 672 fallbacks, 76.0s)
+line 0.25 [23:18:57] v1c (live river) vs run:v1c      -4.4 ±  21.4 bb/100  (20000 hands, Fixed(400) stacks, 104661 decisions, 0 fallbacks, 266.1s)
+line 0.5 [23:19:08] v1c (live river) vs maniac     +787.1 ± 173.8 bb/100  (4000 hands, Fixed(400) stacks, 11131 decisions, 550 fallbacks, 6.5s)
+line 0.5 [23:20:24] v1c (live river) vs minbet     +793.7 ± 146.7 bb/100  (4000 hands, Fixed(400) stacks, 15574 decisions, 672 fallbacks, 75.9s)
+line 0.5 [23:24:54] v1c (live river) vs run:v1c      -8.4 ±  23.2 bb/100  (20000 hands, Fixed(400) stacks, 104545 decisions, 0 fallbacks, 266.3s)
+=== line done

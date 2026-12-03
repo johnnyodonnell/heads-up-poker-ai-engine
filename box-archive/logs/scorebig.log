@@ -1,0 +1,6 @@
+[07:27:36] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.9s to load)
+[07:27:39] engine v1a: abstraction a200 [169, 200, 200, 200], stacks [200] (3.0s to load)
+[07:32:13] v1c (live river) vs run:v1c  scored live - table:   -8.20 ±  0.50 bb/100 (opponent's range),   -8.52 ±  1.01 (its real hand; difference +0.32 ± 0.91); 269202 decisions scored, 0 without a range, 0 range misses
+[07:32:13] v1c (live river) vs run:v1c     -10.2 ±   1.4 bb/100  (800000 hands, Full stacks, 4201270 decisions, 23 fallbacks, 273.4s)
+[07:36:45] v1c (live river) vs run:v1a  scored live - table:  -10.56 ±  0.53 bb/100 (opponent's range),  -10.51 ±  1.06 (its real hand; difference -0.05 ± 0.93); 275517 decisions scored, 0 without a range, 0 range misses
+[07:36:45] v1c (live river) vs run:v1a      -5.2 ±   2.1 bb/100  (800000 hands, Full stacks, 4238691 decisions, 27 fallbacks, 272.7s)

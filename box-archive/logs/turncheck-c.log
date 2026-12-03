@@ -1,0 +1,10 @@
+[20:24:53] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.8s to load)
+[20:24:57] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.8s to load)
+[20:25:01] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.8s to load)
+[20:25:01] 400 spots per opponent in 0.0s
+[20:32:58] setting 0 (default) done in 477s
+[20:32:58] vs v1c: the bot makes a first turn decision in 42.7% of hands
+[20:32:58] vs v1c@1.35: the bot makes a first turn decision in 38.9% of hands
+[20:32:58] 0 default                           v1c:  +0.84 ± 3.37  v1c@1.35:  -3.08 ± 3.48  pooled  -1.12 ± 2.43 bb/100 | exploitability 1.89% pot, solve 11221 ms
+[20:32:58] (advantage of the bot's first turn decisions over the table's, the table playing on, in bb/100 hands, 95%; real-hand versions in --save)
+[20:32:58] per-spot rows in /home/johnny/Workspace/heads-up-poker-ai-engine/tmp/turncheck-c.tsv

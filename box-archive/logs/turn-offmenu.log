@@ -1,0 +1,4 @@
+[20:50:20] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.8s to load)
+[20:50:24] engine v1c: abstraction a10k [169, 10000, 5000, 2000], stacks [12, 24, 50, 70, 100, 140, 200] (3.7s to load)
+[23:23:22] v1c (live turn) vs run:v1c@1.35 scored live - table:   +5.44 ±  3.08 bb/100 (opponent's range),  +11.72 ±  7.16 (its real hand; difference -6.28 ± 6.47); 26667 decisions scored, 0 without a range, 0 range misses
+[23:23:22] v1c (live turn) vs run:v1c@1.35    +15.7 ±  10.0 bb/100  (32000 hands, Full stacks, 169089 decisions, 234 fallbacks, 15494 turn solves (10492 on the GPU), 9178.9s)

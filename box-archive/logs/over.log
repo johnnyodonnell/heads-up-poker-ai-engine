@@ -1,0 +1,5 @@
+[12:10:34] v1c (live river) vs station    +196.6 ±  19.3 bb/100  (20000 hands, Fixed(400) stacks, 76783 decisions, 0 fallbacks, 1518.8s)
+[12:11:38] v1c (live river) vs maniac     +922.0 ±  77.2 bb/100  (20000 hands, Fixed(400) stacks, 55838 decisions, 3157 fallbacks, 64.3s)
+[12:12:23] v1c (live river) vs nit         +54.8 ±  16.8 bb/100  (20000 hands, Fixed(400) stacks, 15341 decisions, 192 fallbacks, 45.1s)
+[12:24:50] v1c (live river) vs minbet     +838.6 ±  61.2 bb/100  (20000 hands, Fixed(400) stacks, 78374 decisions, 3576 fallbacks, 747.0s)
+[12:26:33] v1c (live river) vs random     +441.0 ±  49.6 bb/100  (20000 hands, Fixed(400) stacks, 33777 decisions, 1462 fallbacks, 103.4s)

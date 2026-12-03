@@ -1,0 +1,120 @@
+--opp-floor 0  --opp-temper 0.7 --opp-mix 0.25       flop   turn   river   | river 
+--opp-floor 0  --opp-temper 0.35 --opp-mix 0         flop   turn   river   | river 
+--opp-floor 0  --opp-temper 0.5 --opp-mix 0          flop -0.953  turn -1.535  river -2.139  | river pit<.1 29.4% surprise -2.15 range 378
+--opp-floor 0 --opp-sizes --opp-temper 1 --opp-mix 0 flop -0.865  turn -1.265  river -1.572  | river pit<.1 35.5% surprise -2.05 range 309
+--opp-floor 0 --opp-sizes --opp-temper 1 --opp-mix 0.1 flop +0.109  turn +0.117  river +0.193  | river pit<.1 27.2% surprise -0.64 range 352
+--opp-floor 0  --opp-temper 1 --opp-mix 0.1          flop +0.087  turn +0.024  river +0.035  | river pit<.1 32.3% surprise -0.95 range 292
+--opp-floor 0  --opp-temper 0.5 --opp-mix 0.25       flop +0.137  turn +0.203  river +0.301  | river pit<.1 13.4% surprise -0.15 range 507
+--opp-floor 0  --opp-temper 0.35 --opp-mix 0.25      flop +0.133  turn +0.211  river +0.315  | river pit<.1 13.1% surprise -0.07 range 568
+--opp-floor 0  --opp-temper 0.35 --opp-mix 0.1       flop +0.112  turn +0.168  river +0.252  | river pit<.1 20.1% surprise -0.33 range 486
+--opp-floor 0  --opp-temper 1 --opp-mix 0            flop -1.001  turn -1.761  river -2.487  | river pit<.1 42.3% surprise -2.88 range 254
+--opp-floor 0 --opp-sizes --opp-temper 0.7 --opp-mix 0.1 flop +0.119  turn +0.170  river +0.275  | river pit<.1 22.9% surprise -0.41 range 418
+--opp-floor 0  --opp-temper 0.5 --opp-mix 0.1        flop +0.112  turn +0.149  river +0.222  | river pit<.1 22.9% surprise -0.45 range 425
+--opp-floor 0 --opp-sizes --opp-temper 0.7 --opp-mix 0.25 flop +0.143  turn +0.219  river +0.339  | river pit<.1 11.4% surprise -0.13 range 500
+--opp-floor 0  --opp-temper 1 --opp-mix 0.25         flop +0.128  turn +0.135  river +0.190  | river pit<.1 14.5% surprise -0.50 range 364
+--opp-floor 0 --opp-sizes --opp-temper 1 --opp-mix 0.25 flop +0.141  turn +0.193  river +0.297  | river pit<.1 12.0% surprise -0.27 range 432
+--opp-floor 0  --opp-temper 0.7 --opp-mix 0.1        flop +0.106  turn +0.105  river +0.155  | river pit<.1 26.8% surprise -0.65 range 360
+--opp-floor 0  --opp-temper 0.7 --opp-mix 0          flop -0.966  turn -1.607  river -2.251  | river pit<.1 35.5% surprise -2.42 range 317
+--opp-floor 0 --opp-sizes --opp-temper 0.7 --opp-mix 0 flop -0.838  turn -1.152  river -1.391  | river pit<.1 29.5% surprise -1.69 range 371
+--opp-floor 0 --opp-sizes --opp-temper 0.5 --opp-mix 0 flop -0.829  turn -1.102  river -1.309  | river pit<.1 24.7% surprise -1.47 range 430
+--opp-floor 0 --opp-sizes --opp-temper 0.5 --opp-mix 0.1 flop +0.121  turn +0.197  river +0.318  | river pit<.1 19.3% surprise -0.26 range 478
+--opp-floor 0.02  --opp-temper 1 --opp-mix 0         flop +0.029  turn -0.091  river -0.134  | river pit<.1 36.5% surprise -1.22 range 273
+--opp-floor 0.02  --opp-temper 0.5 --opp-mix 0       flop +0.125  turn +0.187  river +0.298  | river pit<.1 15.4% surprise -0.19 range 493
+--opp-floor 0.02  --opp-temper 0.7 --opp-mix 0.25    flop +0.129  turn +0.188  river +0.292  | river pit<.1 9.7% surprise -0.11 range 504
+--opp-floor 0.02  --opp-temper 0.5 --opp-mix 0.1     flop +0.127  turn +0.198  river +0.315  | river pit<.1 11.8% surprise -0.07 range 543
+--opp-floor 0.02  --opp-temper 1 --opp-mix 0.1       flop +0.098  turn +0.070  river +0.121  | river pit<.1 25.9% surprise -0.73 range 313
+--opp-floor 0 --opp-sizes --opp-temper 0.35 --opp-mix 0 flop -0.829  turn -1.084  river -1.279  | river pit<.1 20.7% surprise -1.34 range 488
+--opp-floor 0.02  --opp-temper 1 --opp-mix 0.25      flop +0.126  turn +0.146  river +0.221  | river pit<.1 11.6% surprise -0.37 range 388
+--opp-floor 0.02  --opp-temper 0.35 --opp-mix 0      flop +0.121  turn +0.201  river +0.320  | river pit<.1 9.8% surprise +0.04 range 632
+--opp-floor 0.02  --opp-temper 0.7 --opp-mix 0.1     flop +0.123  turn +0.162  river +0.259  | river pit<.1 17.0% surprise -0.33 range 420
+--opp-floor 0.02  --opp-temper 0.5 --opp-mix 0.25    flop +0.121  turn +0.196  river +0.310  | river pit<.1 7.5% surprise +0.05 range 625
+--opp-floor 0.02  --opp-temper 0.35 --opp-mix 0.25   flop +0.105  turn +0.180  river +0.287  | river pit<.1 5.6% surprise +0.13 range 747
+--opp-floor 0.02  --opp-temper 0.35 --opp-mix 0.1    flop +0.116  turn +0.195  river +0.311  | river pit<.1 7.7% surprise +0.08 range 677
+--opp-floor 0.02  --opp-temper 0.7 --opp-mix 0       flop +0.102  turn +0.109  river +0.177  | river pit<.1 24.6% surprise -0.57 range 373
+--opp-floor 0 --opp-sizes --opp-temper 0.5 --opp-mix 0.25 flop +0.140  turn +0.229  river +0.358  | river pit<.1 10.9% surprise -0.03 range 561
+--opp-floor 0 --opp-sizes --opp-temper 0.35 --opp-mix 0.1 flop +0.118  turn +0.205  river +0.331  | river pit<.1 15.9% surprise -0.17 range 536
+--opp-floor 0 --opp-sizes --opp-temper 0.35 --opp-mix 0.25 flop +0.135  turn +0.229  river +0.358  | river pit<.1 10.3% surprise +0.03 range 616
+--opp-floor 0.02 --opp-sizes --opp-temper 0.7 --opp-mix 0.25 flop   turn   river   | river 
+--opp-floor 0.02 --opp-sizes --opp-temper 1 --opp-mix 0.25 flop   turn   river   | river 
+--opp-floor 0.05  --opp-temper 1 --opp-mix 0.25      flop +0.119  turn +0.154  river +0.242  | river pit<.1 10.9% surprise -0.26 range 430
+--opp-floor 0.05  --opp-temper 1 --opp-mix 0         flop +0.070  turn +0.019  river +0.040  | river pit<.1 29.7% surprise -0.86 range 307
+--opp-floor 0.05  --opp-temper 1 --opp-mix 0.1       flop +0.103  turn +0.105  river +0.177  | river pit<.1 21.1% surprise -0.54 range 350
+--opp-floor 0.02 --opp-sizes --opp-temper 0.35 --opp-mix 0 flop +0.132  turn +0.224  river +0.359  | river pit<.1 8.4% surprise +0.07 range 641
+--opp-floor 0.05  --opp-temper 0.7 --opp-mix 0.1     flop +0.119  turn +0.173  river +0.279  | river pit<.1 13.5% surprise -0.18 range 484
+--opp-floor 0.05  --opp-temper 0.7 --opp-mix 0.25    flop +0.118  turn +0.182  river +0.290  | river pit<.1 8.5% surprise -0.02 range 569
+--opp-floor 0.02 --opp-sizes --opp-temper 0.35 --opp-mix 0.1 flop +0.126  turn +0.216  river +0.346  | river pit<.1 6.7% surprise +0.12 range 685
+--opp-floor 0.02 --opp-sizes --opp-temper 0.35 --opp-mix 0.25 flop +0.113  turn +0.197  river +0.316  | river pit<.1 4.6% surprise +0.16 range 753
+--opp-floor 0.02 --opp-sizes --opp-temper 0.5 --opp-mix 0.25 flop +0.131  turn +0.220  river +0.350  | river pit<.1 6.3% surprise +0.10 range 645
+--opp-floor 0.05  --opp-temper 0.7 --opp-mix 0       flop +0.112  turn +0.151  river +0.244  | river pit<.1 18.8% surprise -0.33 range 435
+--opp-floor 0.02 --opp-sizes --opp-temper 0.5 --opp-mix 0 flop +0.137  turn +0.222  river +0.355  | river pit<.1 14.0% surprise -0.12 range 515
+--opp-floor 0.02 --opp-sizes --opp-temper 0.5 --opp-mix 0.1 flop +0.138  turn +0.228  river +0.365  | river pit<.1 10.2% surprise -0.01 range 564
+--opp-floor 0.02 --opp-sizes --opp-temper 1 --opp-mix 0 flop +0.051  turn +0.005  river +0.024  | river pit<.1 32.6% surprise -0.96 range 320
+--opp-floor 0.02 --opp-sizes --opp-temper 0.7 --opp-mix 0 flop +0.116  turn +0.164  river +0.267  | river pit<.1 22.9% surprise -0.44 range 409
+--opp-floor 0.02 --opp-sizes --opp-temper 1 --opp-mix 0.1 flop +0.119  turn +0.144  river +0.238  | river pit<.1 23.7% surprise -0.53 range 365
+--opp-floor 0.02 --opp-sizes --opp-temper 0.7 --opp-mix 0.1 flop +0.137  turn +0.208  river +0.333  | river pit<.1 15.7% surprise -0.22 range 457
+--opp-floor 0.05 --opp-sizes --opp-temper 0.5 --opp-mix 0.25 flop   turn   river   | river 
+--opp-floor 0.05  --opp-temper 0.35 --opp-mix 0.1    flop   turn   river   | river 
+--opp-floor 0.05  --opp-temper 0.5 --opp-mix 0.1     flop +0.115  turn +0.188  river +0.302  | river pit<.1 9.3% surprise +0.02 range 622
+--opp-floor 0.05 --opp-sizes --opp-temper 1 --opp-mix 0.25 flop   turn   river   | river 
+--opp-floor 0.05  --opp-temper 0.5 --opp-mix 0       flop +0.118  turn +0.188  river +0.302  | river pit<.1 11.6% surprise -0.05 range 574
+--opp-floor 0.05  --opp-temper 0.35 --opp-mix 0      flop +0.105  turn +0.180  river +0.289  | river pit<.1 7.6% surprise +0.10 range 714
+--opp-floor 0.05 --opp-sizes --opp-temper 0.5 --opp-mix 0.1 flop +0.132  turn +0.221  river +0.352  | river pit<.1 7.9% surprise +0.07 range 626
+--opp-floor 0.05 --opp-sizes --opp-temper 0.5 --opp-mix 0 flop +0.136  turn +0.225  river +0.358  | river pit<.1 10.5% surprise +0.00 range 579
+--opp-floor 0.05 --opp-sizes --opp-temper 1 --opp-mix 0.1 flop +0.129  turn +0.171  river +0.277  | river pit<.1 19.9% surprise -0.40 range 387
+--opp-floor 0.05 --opp-sizes --opp-temper 0.7 --opp-mix 0 flop +0.134  turn +0.202  river +0.320  | river pit<.1 17.9% surprise -0.25 range 453
+--opp-floor 0.05 --opp-sizes --opp-temper 1 --opp-mix 0 flop +0.097  turn +0.098  river +0.156  | river pit<.1 27.9% surprise -0.71 range 342
+--opp-floor 0.05 --opp-sizes --opp-temper 0.7 --opp-mix 0.25 flop +0.135  turn +0.219  river +0.347  | river pit<.1 7.1% surprise +0.04 range 587
+--opp-floor 0.05  --opp-temper 0.5 --opp-mix 0.25    flop +0.106  turn +0.178  river +0.286  | river pit<.1 6.5% surprise +0.09 range 699
+--opp-floor 0.05  --opp-temper 0.35 --opp-mix 0.25   flop +0.088  turn +0.155  river +0.250  | river pit<.1 5.2% surprise +0.14 range 811
+--opp-floor 0.05 --opp-sizes --opp-temper 0.7 --opp-mix 0.1 flop +0.140  turn +0.218  river +0.348  | river pit<.1 12.6% surprise -0.10 range 502
+--opp-floor 0.05 --opp-sizes --opp-temper 0.35 --opp-mix 0.25 flop +0.100  turn +0.175  river +0.282  | river pit<.1 4.5% surprise +0.17 range 808
+--opp-floor 0.05 --opp-sizes --opp-temper 0.35 --opp-mix 0 flop +0.120  turn +0.207  river +0.331  | river pit<.1 6.3% surprise +0.13 range 710
+--opp-floor 0.05 --opp-sizes --opp-temper 0.35 --opp-mix 0.1 flop +0.113  turn +0.196  river +0.314  | river pit<.1 5.4% surprise +0.15 range 749
+--opp-floor 0.1  --opp-temper 0.5 --opp-mix 0.1      flop   turn   river   | river 
+--opp-floor 0.1  --opp-temper 0.7 --opp-mix 0.25     flop   turn   river   | river 
+--opp-floor 0.1 --opp-sizes --opp-temper 1 --opp-mix 0.25 flop +0.136  turn +0.207  river +0.328  | river pit<.1 8.6% surprise -0.06 range 516
+--opp-floor 0.1 --opp-sizes --opp-temper 1 --opp-mix 0 flop +0.122  turn +0.158  river +0.248  | river pit<.1 21.8% surprise -0.46 range 383
+--opp-floor 0.1 --opp-sizes --opp-temper 0.7 --opp-mix 0 flop +0.136  turn +0.214  river +0.339  | river pit<.1 12.8% surprise -0.09 range 519
+--opp-floor 0.1  --opp-temper 0.35 --opp-mix 0       flop +0.086  turn +0.152  river +0.248  | river pit<.1 6.5% surprise +0.12 range 792
+--opp-floor 0.1 --opp-sizes --opp-temper 1 --opp-mix 0.1 flop +0.135  turn +0.192  river +0.307  | river pit<.1 15.0% surprise -0.25 range 431
+--opp-floor 0.1  --opp-temper 0.35 --opp-mix 0.25    flop +0.070  turn +0.127  river +0.208  | river pit<.1 4.9% surprise +0.14 range 866
+--opp-floor 0.1  --opp-temper 0.35 --opp-mix 0.1     flop +0.080  turn +0.143  river +0.234  | river pit<.1 5.5% surprise +0.13 range 822
+--opp-floor 0.1  --opp-temper 1 --opp-mix 0          flop +0.089  turn +0.091  river +0.153  | river pit<.1 23.2% surprise -0.54 range 369
+--opp-floor 0.1  --opp-temper 1 --opp-mix 0.1        flop +0.103  turn +0.131  river +0.219  | river pit<.1 16.7% surprise -0.33 range 416
+--opp-floor 0.1  --opp-temper 0.5 --opp-mix 0.25     flop +0.088  turn +0.154  river +0.250  | river pit<.1 6.0% surprise +0.12 range 774
+--opp-floor 0.1  --opp-temper 1 --opp-mix 0.25       flop +0.109  turn +0.156  river +0.252  | river pit<.1 9.9% surprise -0.13 range 501
+--opp-floor 0.1  --opp-temper 0.7 --opp-mix 0.1      flop +0.108  turn +0.170  river +0.278  | river pit<.1 10.9% surprise -0.05 range 571
+--opp-floor 0.1  --opp-temper 0.7 --opp-mix 0        flop +0.108  turn +0.164  river +0.268  | river pit<.1 13.9% surprise -0.14 range 522
+--opp-floor 0.1  --opp-temper 0.5 --opp-mix 0        flop +0.102  turn +0.172  river +0.281  | river pit<.1 9.1% surprise +0.04 range 666
+--opp-floor 0.1 --opp-sizes --opp-temper 0.7 --opp-mix 0.25 flop +0.125  turn +0.207  river +0.330  | river pit<.1 6.6% surprise +0.09 range 649
+--opp-floor 0.1 --opp-sizes --opp-temper 0.7 --opp-mix 0.1 flop +0.134  turn +0.216  river +0.344  | river pit<.1 9.6% surprise +0.00 range 568
+--opp-floor 0.2  --opp-temper 0.7 --opp-mix 0.1      flop   turn   river   | river 
+--opp-floor 0.1 --opp-sizes --opp-temper 0.35 --opp-mix 0.1 flop   turn   river   | river 
+--opp-floor 0.2  --opp-temper 0.5 --opp-mix 0.25     flop +0.063  turn +0.116  river +0.193  | river pit<.1 5.3% surprise +0.12 range 862
+--opp-floor 0.1 --opp-sizes --opp-temper 0.5 --opp-mix 0 flop +0.126  turn +0.211  river +0.337  | river pit<.1 8.3% surprise +0.08 range 655
+--opp-floor 0.2  --opp-temper 1 --opp-mix 0          flop +0.091  turn +0.133  river +0.219  | river pit<.1 15.7% surprise -0.21 range 501
+--opp-floor 0.1 --opp-sizes --opp-temper 0.5 --opp-mix 0.1 flop +0.119  turn +0.202  river +0.324  | river pit<.1 6.8% surprise +0.12 range 698
+--opp-floor 0.1 --opp-sizes --opp-temper 0.5 --opp-mix 0.25 flop +0.107  turn +0.184  river +0.296  | river pit<.1 5.4% surprise +0.16 range 765
+--opp-floor 0.2  --opp-temper 0.5 --opp-mix 0.1      flop +0.072  turn +0.130  river +0.216  | river pit<.1 6.2% surprise +0.11 range 817
+--opp-floor 0.2  --opp-temper 0.5 --opp-mix 0        flop +0.077  turn +0.138  river +0.228  | river pit<.1 6.9% surprise +0.10 range 785
+--opp-floor 0.2  --opp-temper 0.7 --opp-mix 0.25     flop +0.078  turn +0.137  river +0.227  | river pit<.1 6.5% surprise +0.10 range 770
+--opp-floor 0.2  --opp-temper 1 --opp-mix 0.1        flop +0.092  turn +0.143  river +0.236  | river pit<.1 12.0% surprise -0.11 range 550
+--opp-floor 0.2  --opp-temper 1 --opp-mix 0.25       flop +0.089  turn +0.145  river +0.239  | river pit<.1 8.1% surprise -0.00 range 632
+--opp-floor 0.1 --opp-sizes --opp-temper 0.35 --opp-mix 0 flop +0.105  turn +0.182  river +0.291  | river pit<.1 5.7% surprise +0.16 range 779
+--opp-floor 0.1 --opp-sizes --opp-temper 0.35 --opp-mix 0.25 flop +0.085  turn +0.150  river +0.243  | river pit<.1 4.2% surprise +0.17 range 858
+--opp-floor 0.2  --opp-temper 0.7 --opp-mix 0        flop +0.089  turn +0.151  river +0.249  | river pit<.1 9.6% surprise +0.01 range 662
+--opp-floor 0.2  --opp-temper 0.35 --opp-mix 0       flop +0.061  turn +0.113  river +0.187  | river pit<.1 5.4% surprise +0.12 range 876
+--opp-floor 0.2  --opp-temper 0.35 --opp-mix 0.25    flop +0.048  turn +0.091  river +0.152  | river pit<.1 4.3% surprise +0.12 range 922
+--opp-floor 0.2  --opp-temper 0.35 --opp-mix 0.1     flop +0.056  turn +0.105  river +0.174  | river pit<.1 4.8% surprise +0.12 range 895
+--opp-floor 0.2 --opp-sizes --opp-temper 1 --opp-mix 0.1 flop +0.130  turn +0.201  river +0.320  | river pit<.1 11.0% surprise -0.06 range 529
+--opp-floor 0.2 --opp-sizes --opp-temper 0.5 --opp-mix 0 flop +0.103  turn +0.178  river +0.286  | river pit<.1 6.5% surprise +0.14 range 763
+--opp-floor 0.2 --opp-sizes --opp-temper 0.5 --opp-mix 0.1 flop +0.097  turn +0.167  river +0.270  | river pit<.1 5.8% surprise +0.15 range 797
+--opp-floor 0.2 --opp-sizes --opp-temper 0.35 --opp-mix 0 flop +0.082  turn +0.144  river +0.232  | river pit<.1 4.8% surprise +0.16 range 860
+--opp-floor 0.2 --opp-sizes --opp-temper 1 --opp-mix 0.25 flop +0.122  turn +0.197  river +0.314  | river pit<.1 7.4% surprise +0.05 range 613
+--opp-floor 0.2 --opp-sizes --opp-temper 0.7 --opp-mix 0 flop +0.122  turn +0.201  river +0.321  | river pit<.1 8.9% surprise +0.06 range 635
+--opp-floor 0.2 --opp-sizes --opp-temper 0.35 --opp-mix 0.25 flop +0.065  turn +0.116  river +0.188  | river pit<.1 3.8% surprise +0.15 range 912
+--opp-floor 0.2 --opp-sizes --opp-temper 0.7 --opp-mix 0.1 flop +0.116  turn +0.194  river +0.312  | river pit<.1 7.3% surprise +0.10 range 680
+--opp-floor 0.2 --opp-sizes --opp-temper 0.7 --opp-mix 0.25 flop +0.105  turn +0.178  river +0.287  | river pit<.1 6.0% surprise +0.14 range 750
+--opp-floor 0.2 --opp-sizes --opp-temper 1 --opp-mix 0 flop +0.130  turn +0.194  river +0.306  | river pit<.1 14.6% surprise -0.17 range 479
+--opp-floor 0.2 --opp-sizes --opp-temper 0.35 --opp-mix 0.1 flop +0.075  turn +0.133  river +0.215  | river pit<.1 4.4% surprise +0.15 range 882
+--opp-floor 0.2 --opp-sizes --opp-temper 0.5 --opp-mix 0.25 flop +0.085  turn +0.149  river +0.241  | river pit<.1 4.6% surprise +0.16 range 846
